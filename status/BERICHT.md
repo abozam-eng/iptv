@@ -1,8 +1,8 @@
 # Stream-Bericht
 
-**Datum:** 27.11.2026, 23:17 UTC
+**Datum:** 28.11.2026, 22:04 UTC
 
-**Geprüft:** 288 Sender · **OK:** 195 · **Fehler:** 93
+**Geprüft:** 288 Sender · **OK:** 190 · **Fehler:** 98
 
 ## Ergebnis nach Gruppe
 
@@ -10,14 +10,14 @@
 | --- | ---: | ---: |
 | Russische Sender | 41 | 14 |
 | Comedy | 15 | 0 |
-| Russische Musik | 7 | 4 |
+| Russische Musik | 6 | 5 |
 | Deutsche Sender | 38 | 24 |
 | Deutsche Serien | 5 | 0 |
 | Deutsche Klassik | 16 | 9 |
 | Deutsche Musik | 15 | 1 |
 | Panorama HD | 15 | 8 |
 | 4K | 8 | 1 |
-| Russische Filme | 23 | 31 |
+| Russische Filme | 19 | 35 |
 | Russische Serien | 3 | 1 |
 | Russische Klassik | 5 | 0 |
 | 18+ | 4 | 0 |
@@ -42,6 +42,7 @@
 - **Russian MusicBox HD** (Russische Musik) — HTTP 403
 - **Mezzo Live HD** (Russische Musik) — HTTP 403
 - **Bridge Deluxe HD** (Russische Musik) — HTTP 403
+- **Classic Music HD (2)** (Russische Musik) — Zeitüberschreitung
 - **ZDF HD** (Deutsche Sender) — HTTP 403
 - **arte HD** (Deutsche Sender) — HTTP 403
 - **3sat HD** (Deutsche Sender) — HTTP 403
@@ -90,6 +91,10 @@
 - **Amedia 1 HD** (Russische Filme) — HTTP 403
 - **Amedia Hit HD** (Russische Filme) — HTTP 403
 - **Blokbaster HD** (Russische Filme) — HTTP 403
+- **City Eden KinoAsia HD** (Russische Filme) — Zeitüberschreitung
+- **City Eden KinoDetektiv HD** (Russische Filme) — Zeitüberschreitung
+- **City Eden KinoFantastika HD** (Russische Filme) — Zeitüberschreitung
+- **City Eden KinoMistika HD** (Russische Filme) — Zeitüberschreitung
 - **Dom Kino Premium HD** (Russische Filme) — HTTP 403
 - **Dorama HD** (Russische Filme) — HTTP 403
 - **Hit HD** (Russische Filme) — HTTP 403
