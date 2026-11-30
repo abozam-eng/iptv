@@ -1,1 +1,14 @@
-
+#EXTM3U
+# Kurzliste öffentlicher RU-Sender (Stand 2026-11-30). Volle Liste: DomaTV_Russische_Sender.m3u8
+#EXTINF:-1 tvg-name="Россия 1 HD" group-title="Russische Sender",Россия 1 HD
+https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
+#EXTINF:-1 tvg-name="НТВ HD" group-title="Russische Sender",НТВ HD
+https://cdn.ntv.ru/ntv-msk_hd/index.m3u8
+#EXTINF:-1 tvg-name="Россия К HD" group-title="Russische Sender",Россия К HD
+https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
+#EXTINF:-1 tvg-name="Мир HD" group-title="Russische Sender",Мир HD
+https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:-1 tvg-name="Мир 24 HD" group-title="Russische Sender",Мир 24 HD
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1 tvg-name="Звезда HD" group-title="Russische Sender",Звезда HD
+https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
