@@ -1,9 +1,9 @@
 #EXTM3U
-# Grok TV – Dorf-Liste (alle Sender geprüft 2026-11-13)
+# Grok TV – Dorf-Liste (Sender aktualisiert 2026-11-30, Status neu geprüft)
 #EXTINF:-1 tvg-country="RU" tvg-name="Россия 1 HD" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png" group-title="Russische Sender",Россия 1 HD
 https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Домашний HD" tvg-logo="https://ngrch.github.io/iptv/logos/domashniy.png" group-title="Russische Sender",Домашний HD
-# TOT: http://stream.mcquack.net/227/tracks-v1a1/mono.ts.m3u8?ads=1&filter.tracks=v1a1
+http://stream.mcquack.net/227/tracks-v1a1/mono.ts.m3u8?ads=1&filter.tracks=v1a1
 #EXTINF:-1 tvg-country="RU" tvg-name="Первый канал HD" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png" group-title="Russische Sender",Первый канал HD
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=Sdew82L2cqXCdrJaKhXASQ&e=2094576482&scheme=https
 #EXTINF:-1 tvg-country="RU" tvg-name="НТВ HD" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png" group-title="Russische Sender",НТВ HD
@@ -183,7 +183,7 @@ https://s6.hopslan.com/rtl2q/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="SUPER RTL" tvg-logo="https://i.imgur.com/KbdK8t9.png" group-title="Deutsche Sender",SUPER RTL
 https://s6.hopslan.com/superX/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="arte HD" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/artehd.png" group-title="Deutsche Sender",arte HD
-https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/master.m3u8
+https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
 #EXTINF:-1 tvg-name="3sat HD" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/3sat.png" group-title="Deutsche Sender",3sat HD
 https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8
 #EXTINF:-1 tvg-name="phoenix HD" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/phoenix.png" group-title="Deutsche Sender",phoenix HD
@@ -303,7 +303,7 @@ https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 #EXTINF:-1 tvg-name="3sat HD" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/3sat.png" group-title="Deutsche Klassik",3sat HD
 https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8
 #EXTINF:-1 tvg-name="arte HD" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/artehd.png" group-title="Deutsche Klassik",arte HD
-https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/master.m3u8
+https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
 #EXTINF:-1 tvg-name="BR Fernsehen HD" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/brhd.png" group-title="Deutsche Klassik",BR Fernsehen HD
 https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
 #EXTINF:-1 tvg-name="MDR HD" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/mdrhd.png" group-title="Deutsche Klassik",MDR HD

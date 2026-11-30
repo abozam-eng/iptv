@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Grok TV</title>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --panel: #151922;
+      --text: #f3f6fb;
+      --muted: #9aa6b8;
+      --line: #2a3344;
+      --accent: #3dd68c;
+      --youtube: #ff3b3b;
+      --grok: #7dd3fc;
+      --focus: #f5d565;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse 80% 50% at 20% -10%, #1a2740 0%, transparent 55%),
+        radial-gradient(ellipse 60% 40% at 100% 0%, #1e1630 0%, transparent 50%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", "Helvetica Neue", system-ui, sans-serif;
+    }
+    .shell {
+      min-height: 100%;
+      display: grid;
+      grid-template-rows: auto auto 1fr;
+      gap: 0.75rem;
+      padding: 0.9rem 1rem 1.2rem;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      letter-spacing: -0.03em;
+    }
+    .brand p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+    .apps {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+    .apps a, .apps button, .chip {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      color: var(--text);
+      text-decoration: none;
+      font: inherit;
+      font-weight: 700;
+      border-radius: 14px;
+      padding: 0.7rem 1rem;
+      cursor: pointer;
+      min-height: 48px;
+    }
+    .apps a:focus-visible, .apps button:focus-visible,
+    .channel:focus-visible, input:focus-visible, select:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+    .apps .yt { border-color: rgba(255,59,59,0.45); color: #ffd0d0; }
+    .apps .grok { border-color: rgba(125,211,252,0.45); color: #d7f2ff; }
+    .apps .cast-hint {
+      color: var(--muted);
+      font-weight: 600;
+      border-style: dashed;
+      cursor: default;
+    }
+    .stage {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 0.85rem;
+      min-height: 0;
+    }
+    @media (max-width: 960px) {
+      .stage { grid-template-columns: 1fr; }
+    }
+    .player-card, .list-card {
+      background: rgba(21, 25, 34, 0.92);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      min-height: 0;
+    }
+    .video-wrap {
+      position: relative;
+      background: #000;
+      aspect-ratio: 16 / 9;
+    }
+    video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      background: #000;
+    }
+    .now {
+      padding: 0.85rem 1rem 1rem;
+      border-top: 1px solid var(--line);
+    }
+    .now .label { color: var(--muted); font-size: 0.9rem; }
+    .now .name {
+      margin-top: 0.15rem;
+      font-size: 1.25rem;
+      font-weight: 750;
+    }
+    .now .status {
+      margin-top: 0.35rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+      min-height: 1.3em;
+    }
+    .now .status.err { color: #ff8b96; }
+    .now .status.ok { color: var(--accent); }
+    .list-card {
+      display: grid;
+      grid-template-rows: auto 1fr;
+    }
+    .filters {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 0.55rem;
+      padding: 0.75rem;
+      border-bottom: 1px solid var(--line);
+    }
+    input[type="search"], select {
+      width: 100%;
+      font: inherit;
+      color: var(--text);
+      background: #0f131b;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 0.65rem 0.75rem;
+      min-height: 46px;
+    }
+    .channels {
+      overflow: auto;
+      max-height: min(62vh, 720px);
+      padding: 0.55rem;
+      display: grid;
+      gap: 0.4rem;
+      align-content: start;
+    }
+    .channel {
+      display: grid;
+      grid-template-columns: 52px 1fr auto;
+      gap: 0.7rem;
+      align-items: center;
+      width: 100%;
+      text-align: left;
+      border: 1px solid transparent;
+      background: #10151f;
+      color: inherit;
+      border-radius: 12px;
+      padding: 0.55rem 0.65rem;
+      cursor: pointer;
+      font: inherit;
+    }
+    .channel.active {
+      border-color: rgba(61, 214, 140, 0.55);
+      box-shadow: inset 0 0 0 1px rgba(61, 214, 140, 0.25);
+    }
+    .channel img, .channel .ph {
+      width: 52px;
+      height: 52px;
+      border-radius: 10px;
+      object-fit: contain;
+      background: #0a0d13;
+    }
+    .channel .ph {
+      display: grid;
+      place-items: center;
+      color: var(--muted);
+      font-weight: 750;
+      font-size: 1.2rem;
+    }
+    .channel .meta .title { font-weight: 700; }
+    .channel .meta .group { color: var(--muted); font-size: 0.88rem; margin-top: 0.1rem; }
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #6b7385;
+    }
+    .dot.ok { background: var(--accent); }
+    .dot.bad { background: #ff5a6a; }
+    .empty, .loading {
+      color: var(--muted);
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="brand">
+        <h1>Grok TV</h1>
+        <p>Für Chromecast: im Chrome-Tab öffnen → Übertragen → deinen Chromecast wählen.</p>
+      </div>
+      <div class="apps">
+        <a class="yt" href="https://www.youtube.com/tv" target="_blank" rel="noopener">YouTube</a>
+        <a class="grok" href="https://grok.com" target="_blank" rel="noopener">Grok</a>
+        <a href="index.html">Senderstatus</a>
+        <span class="cast-hint">Cast: Chrome → ⋮ → Übertragen</span>
+      </div>
+    </header>
+
+    <div class="stage">
+      <section class="player-card">
+        <div class="video-wrap">
+          <video id="video" controls playsinline></video>
+        </div>
+        <div class="now">
+          <div class="label">Jetzt</div>
+          <div class="name" id="now-name">Sender wählen</div>
+          <div class="status" id="now-status">Playlist wird geladen …</div>
+        </div>
+      </section>
+
+      <section class="list-card">
+        <div class="filters">
+          <input id="search" type="search" placeholder="Sender suchen" autocomplete="off">
+          <select id="group" aria-label="Gruppe">
+            <option value="">Alle Gruppen</option>
+          </select>
+        </div>
+        <div class="channels" id="channels">
+          <div class="loading">Sender werden geladen …</div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    const PLAYLIST_URL = "https://raw.githubusercontent.com/abozam-eng/iptv/main/DomaTV_Russische_Sender.m3u8";
+    const HOUSE_URL = "https://raw.githubusercontent.com/abozam-eng/iptv/main/House.m3u";
+    const STATUS_URL = "https://raw.githubusercontent.com/abozam-eng/iptv/main/status/status.json";
+
+    const video = document.getElementById("video");
+    const channelsEl = document.getElementById("channels");
+    const searchEl = document.getElementById("search");
+    const groupEl = document.getElementById("group");
+    const nowName = document.getElementById("now-name");
+    const nowStatus = document.getElementById("now-status");
+
+    let channels = [];
+    let statusMap = new Map();
+    let hls = null;
+    let activeKey = "";
+
+    function parseAttrs(line) {
+      const attrs = {};
+      const re = /([\w-]+)="([^"]*)"/g;
+      let match;
+      while ((match = re.exec(line))) attrs[match[1]] = match[2];
+      return attrs;
+    }
+
+    function parsePlaylist(text, source) {
+      const lines = text.split(/\r?\n/);
+      const list = [];
+      for (let i = 0; i < lines.length; i++) {
+        const line = lines[i].trim();
+        if (!line.startsWith("#EXTINF")) continue;
+        const attrs = parseAttrs(line);
+        const comma = line.indexOf(",");
+        const title = comma >= 0 ? line.slice(comma + 1).trim() : "";
+        let url = "";
+        for (let j = i + 1; j < lines.length; j++) {
+          const next = lines[j].trim();
+          if (!next) continue;
+          if (next.startsWith("#")) continue;
+          url = next;
+          break;
+        }
+        if (!url) continue;
+        const name = (attrs["tvg-name"] || title || "Unbekannt").trim();
+        const group = (attrs["group-title"] || "Ohne Gruppe").trim();
+        list.push({
+          key: source + "|" + group + "|" + name + "|" + url,
+          name: name,
+          group: group,
+          logo: (attrs["tvg-logo"] || "").trim(),
+          url: url,
+          source: source
+        });
+      }
+      return list;
+    }
+
+    function setStatus(text, kind) {
+      nowStatus.textContent = text;
+      nowStatus.className = "status" + (kind ? " " + kind : "");
+    }
+
+    function stopPlayback() {
+      if (hls) {
+        hls.destroy();
+        hls = null;
+      }
+      video.removeAttribute("src");
+      video.load();
+    }
+
+    function playChannel(channel) {
+      activeKey = channel.key;
+      nowName.textContent = channel.name;
+      setStatus("Verbinde …");
+      stopPlayback();
+      render();
+
+      const url = channel.url;
+      const canNative = video.canPlayType("application/vnd.apple.mpegurl");
+
+      const onError = function (msg) {
+        setStatus(msg || "Wiedergabe fehlgeschlagen", "err");
+      };
+
+      if (Hls.isSupported()) {
+        hls = new Hls({
+          enableWorker: true,
+          lowLatencyMode: false,
+          maxBufferLength: 30
+        });
+        hls.loadSource(url);
+        hls.attachMedia(video);
+        hls.on(Hls.Events.MANIFEST_PARSED, function () {
+          setStatus("Läuft – jetzt Chromecast-Übertragung starten", "ok");
+          video.play().catch(function () {
+            setStatus("Bereit – Play drücken, dann casten", "ok");
+          });
+        });
+        hls.on(Hls.Events.ERROR, function (_event, data) {
+          if (!data.fatal) return;
+          onError("Stream nicht erreichbar (" + (data.details || data.type) + ")");
+        });
+        return;
+      }
+
+      if (canNative) {
+        video.src = url;
+        video.addEventListener("loadedmetadata", function once() {
+          video.removeEventListener("loadedmetadata", once);
+          setStatus("Läuft – jetzt Chromecast-Übertragung starten", "ok");
+          video.play().catch(function () {
+            setStatus("Bereit – Play drücken, dann casten", "ok");
+          });
+        });
+        video.addEventListener("error", function () {
+          onError("Stream nicht erreichbar");
+        });
+        return;
+      }
+
+      onError("Dieser Browser kann HLS nicht abspielen. Bitte Chrome am PC nutzen.");
+    }
+
+    function stateOf(channel) {
+      const entry = statusMap.get(channel.group + "\0" + channel.name);
+      if (!entry) return "unknown";
+      return entry.ok ? "ok" : "bad";
+    }
+
+    function render() {
+      const q = searchEl.value.trim().toLowerCase();
+      const group = groupEl.value;
+      const frag = document.createDocumentFragment();
+      let shown = 0;
+
+      channels.forEach(function (channel) {
+        if (group && channel.group !== group) return;
+        if (q && channel.name.toLowerCase().indexOf(q) === -1 && channel.group.toLowerCase().indexOf(q) === -1) return;
+        shown += 1;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "channel" + (channel.key === activeKey ? " active" : "");
+        btn.addEventListener("click", function () { playChannel(channel); });
+
+        if (channel.logo && /^https?:\/\//i.test(channel.logo)) {
+          const img = document.createElement("img");
+          img.alt = "";
+          img.referrerPolicy = "no-referrer";
+          img.src = channel.logo;
+          img.addEventListener("error", function () {
+            img.replaceWith(placeholder(channel.name));
+          });
+          btn.appendChild(img);
+        } else {
+          btn.appendChild(placeholder(channel.name));
+        }
+
+        const meta = document.createElement("div");
+        meta.className = "meta";
+        const title = document.createElement("div");
+        title.className = "title";
+        title.textContent = channel.name;
+        const g = document.createElement("div");
+        g.className = "group";
+        g.textContent = channel.group + (channel.source === "house" ? " · House" : "");
+        meta.appendChild(title);
+        meta.appendChild(g);
+        btn.appendChild(meta);
+
+        const dot = document.createElement("span");
+        dot.className = "dot " + stateOf(channel);
+        btn.appendChild(dot);
+        frag.appendChild(btn);
+      });
+
+      channelsEl.replaceChildren();
+      if (!shown) {
+        const empty = document.createElement("div");
+        empty.className = "empty";
+        empty.textContent = channels.length ? "Keine Sender für diese Suche." : "Keine Sender geladen.";
+        channelsEl.appendChild(empty);
+        return;
+      }
+      channelsEl.appendChild(frag);
+    }
+
+    function placeholder(name) {
+      const box = document.createElement("div");
+      box.className = "ph";
+      box.textContent = (name || "?").trim().charAt(0) || "?";
+      return box;
+    }
+
+    function fillGroups() {
+      const groups = [];
+      const seen = new Set();
+      channels.forEach(function (c) {
+        if (seen.has(c.group)) return;
+        seen.add(c.group);
+        groups.push(c.group);
+      });
+      groupEl.replaceChildren();
+      const all = document.createElement("option");
+      all.value = "";
+      all.textContent = "Alle Gruppen";
+      groupEl.appendChild(all);
+      groups.forEach(function (g) {
+        const opt = document.createElement("option");
+        opt.value = g;
+        opt.textContent = g;
+        groupEl.appendChild(opt);
+      });
+    }
+
+    async function load() {
+      const bust = "?t=" + Date.now();
+      try {
+        const [mainRes, houseRes, statusRes] = await Promise.all([
+          fetch(PLAYLIST_URL + bust, { cache: "no-store" }),
+          fetch(HOUSE_URL + bust, { cache: "no-store" }),
+          fetch(STATUS_URL + bust, { cache: "no-store" }).catch(function () { return null; })
+        ]);
+        if (!mainRes.ok) throw new Error("playlist");
+        const mainText = await mainRes.text();
+        let houseText = "";
+        if (houseRes.ok) houseText = await houseRes.text();
+        channels = parsePlaylist(mainText, "main");
+        if (houseText) {
+          channels = parsePlaylist(houseText, "house").concat(channels);
+        }
+        if (statusRes && statusRes.ok) {
+          const status = await statusRes.json();
+          if (status && Array.isArray(status.entries)) {
+            status.entries.forEach(function (entry) {
+              if (!entry || !entry.name) return;
+              statusMap.set((entry.group || "Ohne Gruppe") + "\0" + entry.name, entry);
+            });
+          }
+        }
+        fillGroups();
+        setStatus(channels.length + " Sender geladen – einen antippen, dann casten", "ok");
+        render();
+      } catch (error) {
+        channelsEl.innerHTML = '<div class="empty">Senderliste konnte nicht geladen werden.</div>';
+        setStatus("Playlist nicht erreichbar", "err");
+      }
+    }
+
+    searchEl.addEventListener("input", render);
+    groupEl.addEventListener("change", render);
+    load();
+  </script>
+</body>
+</html>

@@ -1,30 +1,38 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="DasErste.de" tvg-name="ARD Das Erste HD" group-title="DEUTSCH",01. Das Erste HD
-http://daserste_live-lh.akamaihd.net/i/daserste_de@91204/master.m3u8
-#EXTINF:-1 tvg-id="ZDF.de" tvg-name="ZDF HD" group-title="DEUTSCH",02. ZDF HD
-https://akamaized.net
-#EXTINF:-1 tvg-id="Arte.de" tvg-name="Arte DE HD" group-title="DEUTSCH",03. Arte DE HD
-https://akamaihd.net
-#EXTINF:-1 tvg-id="3sat.de" tvg-name="3sat HD" group-title="DEUTSCH",04. 3sat HD
-https://akamaized.net
-#EXTINF:-1 tvg-id="BR.de" tvg-name="BR Fernsehen HD" group-title="DEUTSCH",05. BR Fernsehen HD
-https://akamaihd.net
-#EXTINF:-1 tvg-id="WDR.de" tvg-name="WDR Köln HD" group-title="DEUTSCH",06. WDR Köln HD
-https://wdr_geoblocking-lh.akamaihd.net/i/wdrfernsehen_koeln@531831/master.m3u8
-#EXTINF:-1 tvg-id="Welt.de" tvg-name="WELT HD" group-title="DEUTSCH",07. WELT HD
-https://t-online.de
-
-#EXTINF:-1 tvg-id="1tv.ru" tvg-name="Perviy Kanal HD" group-title="RUSSIAN",08. Perviy Kanal (1 TV) HD
-https://1tv.ru
-#EXTINF:-1 tvg-id="Rossiya1.ru" tvg-name="Rossiya 1" group-title="RUSSIAN",09. Rossiya 1 HD
-https://cdnvideo.ru
-#EXTINF:-1 tvg-id="RTR-Planeta.ru" tvg-name="RTR Planeta" group-title="RUSSIAN",10. RTR Planeta
-https://cdnvideo.ru
-#EXTINF:-1 tvg-id="NTV.ru" tvg-name="NTV" group-title="RUSSIAN",11. NTV HD
-https://cdnvideo.ru
-#EXTINF:-1 tvg-id="CTC.ru" tvg-name="CTC" group-title="RUSSIAN",12. CTC
-https://cdnvideo.ru
-#EXTINF:-1 tvg-id="RenTV.ru" tvg-name="Ren TV" group-title="RUSSIAN",13. Ren TV
-https://cdnvideo.ru
-#EXTINF:-1 tvg-id="TNT.ru" tvg-name="TNT" group-title="RUSSIAN",14. TNT
-https://cdnvideo.ru
+# Grok TV – House (öffentliche Free-to-Air Sender, aktualisiert 2026-11-30 Europe/Berlin)
+#EXTINF:-1 tvg-id="DasErste.de" tvg-name="Das Erste HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Das_Erste_2014.svg/200px-Das_Erste_2014.svg.png" group-title="DEUTSCH",01. Das Erste HD
+https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="ZDF.de" tvg-name="ZDF HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/ZDF_logo.svg/200px-ZDF_logo.svg.png" group-title="DEUTSCH",02. ZDF HD
+https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8
+#EXTINF:-1 tvg-id="Arte.de" tvg-name="Arte DE HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Arte_Logo_2017.svg/200px-Arte_Logo_2017.svg.png" group-title="DEUTSCH",03. Arte DE HD
+https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
+#EXTINF:-1 tvg-id="3sat.de" tvg-name="3sat HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/200px-3sat_2019.svg.png" group-title="DEUTSCH",04. 3sat HD
+https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8
+#EXTINF:-1 tvg-id="One.de" tvg-name="ONE HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/200px-One_2022.svg.png" group-title="DEUTSCH",05. ONE HD
+https://mcdn-one.ard.de/ardone/hls/master.m3u8
+#EXTINF:-1 tvg-id="Phoenix.de" tvg-name="phoenix HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Phoenix-logo-2018.svg/200px-Phoenix-logo-2018.svg.png" group-title="DEUTSCH",06. phoenix HD
+https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
+#EXTINF:-1 tvg-id="tagesschau24.de" tvg-name="tagesschau24 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Tagesschau24-2012.svg/200px-Tagesschau24-2012.svg.png" group-title="DEUTSCH",07. tagesschau24 HD
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+#EXTINF:-1 tvg-id="ZDFneo.de" tvg-name="ZDFneo HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/ZDFneo2017_Logo.svg/200px-ZDFneo2017_Logo.svg.png" group-title="DEUTSCH",08. ZDFneo HD
+https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8
+#EXTINF:-1 tvg-id="ZDFinfo.de" tvg-name="ZDFinfo HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/ZDFinfo_2011.svg/200px-ZDFinfo_2011.svg.png" group-title="DEUTSCH",09. ZDFinfo HD
+https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8
+#EXTINF:-1 tvg-id="KiKA.de" tvg-name="KiKA HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/KiKA_Logo_2012.svg/200px-KiKA_Logo_2012.svg.png" group-title="DEUTSCH",10. KiKA HD
+https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
+#EXTINF:-1 tvg-id="WDR.de" tvg-name="WDR HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/WDR_Logo_2012.svg/200px-WDR_Logo_2012.svg.png" group-title="DEUTSCH",11. WDR HD
+https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="NDR.de" tvg-name="NDR HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/NDR_logo_2017.svg/200px-NDR_logo_2017.svg.png" group-title="DEUTSCH",12. NDR HD
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
+#EXTINF:-1 tvg-id="BR.de" tvg-name="BR Fernsehen HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/BR_Fernsehen_Logo_2016.svg/200px-BR_Fernsehen_Logo_2016.svg.png" group-title="DEUTSCH",13. BR Fernsehen HD
+https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="hr.de" tvg-name="hr-fernsehen HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Hr-fernsehen_Logo_2015.svg/200px-Hr-fernsehen_Logo_2015.svg.png" group-title="DEUTSCH",14. hr-fernsehen HD
+https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8
+#EXTINF:-1 tvg-id="Rossiya1.ru" tvg-name="Россия 1 HD" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png" group-title="RUSSIAN",15. Россия 1 HD
+https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="НТВ HD" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png" group-title="RUSSIAN",16. НТВ HD
+https://cdn.ntv.ru/ntv-msk_hd/index.m3u8
+#EXTINF:-1 tvg-id="RossiyaK.ru" tvg-name="Россия К HD" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_k.png" group-title="RUSSIAN",17. Россия К HD
+https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Mir.ru" tvg-name="Мир HD" tvg-logo="https://ngrch.github.io/iptv/logos/mir.png" group-title="RUSSIAN",18. Мир HD
+https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8

@@ -1,0 +1,170 @@
+{
+  "checked_at": "2026-11-30T21:37:29Z",
+  "total": 18,
+  "ok": 11,
+  "failed": 7,
+  "entries": [
+    {
+      "name": "Das Erste HD",
+      "group": "DEUTSCH",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Das_Erste_2014.svg/200px-Das_Erste_2014.svg.png",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-11-30T21:37:28Z"
+    },
+    {
+      "name": "ZDF HD",
+      "group": "DEUTSCH",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/ZDF_logo.svg/200px-ZDF_logo.svg.png",
+      "ok": false,
+      "http": 403,
+      "error": "HTTP 403",
+      "checked_at": "2026-11-30T21:37:27Z"
+    },
+    {
+      "name": "Arte DE HD",
+      "group": "DEUTSCH",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Arte_Logo_2017.svg/200px-Arte_Logo_2017.svg.png",
+      "ok": false,
+      "http": 403,
+      "error": "HTTP 403",
+      "checked_at": "2026-11-30T21:37:27Z"
+    },
+    {
+      "name": "3sat HD",
+      "group": "DEUTSCH",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/200px-3sat_2019.svg.png",
+      "ok": false,
+      "http": 403,
+      "error": "HTTP 403",
+      "checked_at": "2026-11-30T21:37:27Z"
+    },
+    {
+      "name": "ONE HD",
+      "group": "DEUTSCH",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/200px-One_2022.svg.png",
+      "ok": false,
+      "http": 403,
+      "error": "HTTP 403",
+      "checked_at": "2026-11-30T21:37:27Z"
+    },
+    {
+      "name": "phoenix HD",
+      "group": "DEUTSCH",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Phoenix-logo-2018.svg/200px-Phoenix-logo-2018.svg.png",
+      "ok": false,
+      "http": 403,
+      "error": "HTTP 403",
+      "checked_at": "2026-11-30T21:37:27Z"
+    },
+    {
+      "name": "tagesschau24 HD",
+      "group": "DEUTSCH",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Tagesschau24-2012.svg/200px-Tagesschau24-2012.svg.png",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-11-30T21:37:27Z"
+    },
+    {
+      "name": "ZDFneo HD",
+      "group": "DEUTSCH",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/ZDFneo2017_Logo.svg/200px-ZDFneo2017_Logo.svg.png",
+      "ok": false,
+      "http": 403,
+      "error": "HTTP 403",
+      "checked_at": "2026-11-30T21:37:27Z"
+    },
+    {
+      "name": "ZDFinfo HD",
+      "group": "DEUTSCH",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/ZDFinfo_2011.svg/200px-ZDFinfo_2011.svg.png",
+      "ok": false,
+      "http": 403,
+      "error": "HTTP 403",
+      "checked_at": "2026-11-30T21:37:27Z"
+    },
+    {
+      "name": "KiKA HD",
+      "group": "DEUTSCH",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/KiKA_Logo_2012.svg/200px-KiKA_Logo_2012.svg.png",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-11-30T21:37:28Z"
+    },
+    {
+      "name": "WDR HD",
+      "group": "DEUTSCH",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/WDR_Logo_2012.svg/200px-WDR_Logo_2012.svg.png",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-11-30T21:37:28Z"
+    },
+    {
+      "name": "NDR HD",
+      "group": "DEUTSCH",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/NDR_logo_2017.svg/200px-NDR_logo_2017.svg.png",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-11-30T21:37:28Z"
+    },
+    {
+      "name": "BR Fernsehen HD",
+      "group": "DEUTSCH",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/BR_Fernsehen_Logo_2016.svg/200px-BR_Fernsehen_Logo_2016.svg.png",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-11-30T21:37:28Z"
+    },
+    {
+      "name": "hr-fernsehen HD",
+      "group": "DEUTSCH",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Hr-fernsehen_Logo_2015.svg/200px-Hr-fernsehen_Logo_2015.svg.png",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-11-30T21:37:28Z"
+    },
+    {
+      "name": "Россия 1 HD",
+      "group": "RUSSIAN",
+      "logo": "https://ngrch.github.io/iptv/logos/rossiya_1.png",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-11-30T21:37:28Z"
+    },
+    {
+      "name": "НТВ HD",
+      "group": "RUSSIAN",
+      "logo": "https://ngrch.github.io/iptv/logos/ntv.png",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-11-30T21:37:28Z"
+    },
+    {
+      "name": "Россия К HD",
+      "group": "RUSSIAN",
+      "logo": "https://ngrch.github.io/iptv/logos/rossiya_k.png",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-11-30T21:37:28Z"
+    },
+    {
+      "name": "Мир HD",
+      "group": "RUSSIAN",
+      "logo": "https://ngrch.github.io/iptv/logos/mir.png",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-11-30T21:37:29Z"
+    }
+  ]
+}
