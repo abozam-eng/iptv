@@ -1,17 +1,17 @@
 # Stream-Bericht
 
-**Datum:** 01.12.2026, 05:36 UTC
+**Datum:** 02.12.2026, 12:59 UTC
 
-**Geprüft:** 294 Sender · **OK:** 261 · **Fehler:** 33
+**Geprüft:** 294 Sender · **OK:** 255 · **Fehler:** 39
 
 ## Ergebnis nach Gruppe
 
 | Gruppe | OK | Fehler |
 | --- | ---: | ---: |
 | Russische Sender | 71 | 0 |
-| Russische Filme | 53 | 0 |
+| Russische Filme | 50 | 3 |
 | Comedy | 15 | 0 |
-| Russische Musik | 9 | 0 |
+| Russische Musik | 7 | 2 |
 | Deutsche Sender | 38 | 24 |
 | Deutsche Serien | 5 | 0 |
 | Deutsche Klassik | 16 | 9 |
@@ -20,10 +20,12 @@
 | 4K | 8 | 0 |
 | Russische Serien | 3 | 0 |
 | Russische Klassik | 3 | 0 |
-| 18+ | 4 | 0 |
+| 18+ | 3 | 1 |
 
 ## Fehlerhafte Sender
 
+- **Classic Music HD** (Russische Musik) — HTTP 503
+- **Classic Music HD (2)** (Russische Musik) — HTTP 503
 - **ZDF HD** (Deutsche Sender) — HTTP 403
 - **arte HD** (Deutsche Sender) — HTTP 403
 - **3sat HD** (Deutsche Sender) — HTTP 403
@@ -57,6 +59,10 @@
 - **arte HD (2)** (Deutsche Klassik) — HTTP 403
 - **MDR HD (2)** (Deutsche Klassik) — HTTP 403
 - **rbb HD (2)** (Deutsche Klassik) — HTTP 403
+- **City Eden KinoDetektiv HD** (Russische Filme) — HTTP 503
+- **City Eden KinoFantastika HD** (Russische Filme) — HTTP 503
+- **City Eden KinoMistika HD** (Russische Filme) — HTTP 503
+- **Miami TV Jenny Live HD** (18+) — Zeitüberschreitung
 
 ---
 
