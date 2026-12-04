@@ -1,17 +1,17 @@
 # Stream-Bericht
 
-**Datum:** 03.12.2026, 17:06 UTC
+**Datum:** 04.12.2026, 22:23 UTC
 
-**Geprüft:** 294 Sender · **OK:** 259 · **Fehler:** 35
+**Geprüft:** 294 Sender · **OK:** 257 · **Fehler:** 37
 
 ## Ergebnis nach Gruppe
 
 | Gruppe | OK | Fehler |
 | --- | ---: | ---: |
-| Russische Sender | 71 | 0 |
+| Russische Sender | 70 | 1 |
 | Russische Filme | 51 | 2 |
 | Comedy | 15 | 0 |
-| Russische Musik | 9 | 0 |
+| Russische Musik | 8 | 1 |
 | Deutsche Sender | 38 | 24 |
 | Deutsche Serien | 5 | 0 |
 | Deutsche Klassik | 16 | 9 |
@@ -24,6 +24,8 @@
 
 ## Fehlerhafte Sender
 
+- **Домашний HD (2)** (Russische Sender) — Verbindung fehlgeschlagen
+- **Bridge Deluxe HD** (Russische Musik) — Zeitüberschreitung
 - **ZDF HD** (Deutsche Sender) — HTTP 403
 - **arte HD** (Deutsche Sender) — HTTP 403
 - **3sat HD** (Deutsche Sender) — HTTP 403
