@@ -1,5 +1,5 @@
 #EXTM3U
-# Grok TV – Dorf-Liste (Top-20 russische Sender + Top-20 Filmsender nur HD ≥720p, geprüft 2026-12-01)
+# Grok TV – Dorf-Liste (Top-20 russische Sender + Top-20 Filmsender nur HD ≥720p, geprüft 2026-12-06)
 #EXTINF:-1 tvg-country="RU" tvg-name="Россия 1 HD" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png" group-title="Russische Sender",Россия 1 HD
 https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Первый канал HD" tvg-logo="https://raw.githubusercontent.com/gnomba/iptv/main/img/pervy.png" group-title="Russische Sender",Первый канал HD
@@ -45,7 +45,7 @@ http://s2.00x00.es/10143/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-country="RU" tvg-name="Киносемья HD" tvg-logo="https://cdn.red-media.ru/wp-content/uploads/2019/12/kinosemja(1).png" group-title="Russische Filme",Киносемья HD
 http://185.121.1.163:8083/Kinosemya/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Киномикс HD" tvg-logo="https://cdn.red-media.ru/wp-content/uploads/2019/12/kinomiks(1).png" group-title="Russische Filme",Киномикс HD
-http://kinowalk.hopto.org/yurich_kinomix_live
+http://s2.00x00.es/10137/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-country="RU" tvg-name="Кинокомедия HD" tvg-logo="https://ngrch.github.io/iptv/logos/kinokomedia.png" group-title="Russische Filme",Кинокомедия HD
 http://s2.00x00.es/10135/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-country="RU" tvg-name="Киносвидание HD" tvg-logo="https://cdn.red-media.ru/wp-content/uploads/2019/12/kinosvidanie(1).png" group-title="Russische Filme",Киносвидание HD
@@ -305,17 +305,17 @@ https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8
 #EXTINF:-1 tvg-name="rbb HD" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rbbhd.png" group-title="Deutsche Sender",rbb HD
 https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8
 #EXTINF:-1 tvg-name="n-tv" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="Deutsche Sender",n-tv
-http://88.212.7.14/live/test_ntv_tizen/playlist.m3u8
+http://88.212.15.50/live/test_ntv_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="Comedy Central HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Deutsche Sender",Comedy Central HD
 http://team-tv.co:81/comedy/index.m3u8
 #EXTINF:-1 tvg-name="WELT HD" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/welt.png" group-title="Deutsche Sender",WELT HD
 http://w-live2weltcms.akamaized.net/hls/live/2041019/Welt-LivePGM/index.m3u8
 #EXTINF:-1 tvg-name="sixx HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sixx_Logo.svg/960px-Sixx_Logo.svg.png" group-title="Deutsche Sender",sixx HD
-http://88.212.7.14/live/test_sixx_tizen/playlist.m3u8
+http://88.212.15.50/live/test_sixx_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="ProSieben MAXX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/ProSieben_MAXX_Logo.svg/960px-ProSieben_MAXX_Logo.svg.png" group-title="Deutsche Sender",ProSieben MAXX
 https://s6.hopslan.com/pro7maxxX/index.m3u8
 #EXTINF:-1 tvg-name="SAT.1 Gold" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png" group-title="Deutsche Sender",SAT.1 Gold
-http://88.212.7.14/live/test_sat_eins_gold_tizen/playlist.m3u8
+http://88.212.15.50/live/test_sat_eins_gold_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="ARD-alpha HD" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/ardalpha.png" group-title="Deutsche Sender",ARD-alpha HD
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 #EXTINF:-1 tvg-name="SR Fernsehen HD" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/srhd.png" group-title="Deutsche Sender",SR Fernsehen HD
@@ -323,7 +323,7 @@ https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
 #EXTINF:-1 tvg-name="Radio Bremen TV HD" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rbtv.png" group-title="Deutsche Sender",Radio Bremen TV HD
 https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
 #EXTINF:-1 tvg-name="Nitro" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png" group-title="Deutsche Sender",Nitro
-http://88.212.7.14/live/test_rtl_nitro_tizen/playlist.m3u8
+http://88.212.15.50/live/test_rtl_nitro_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="Deutsche Welle HD" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="Deutsche Sender",Deutsche Welle HD
 http://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 #EXTINF:-1 tvg-name="Welt der Wunder HD" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/weltderwunder.png" group-title="Deutsche Sender",Welt der Wunder HD
@@ -333,11 +333,11 @@ http://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
 #EXTINF:-1 tvg-name="ZDF HD (2)" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/zdfhd.png" group-title="Deutsche Sender",ZDF HD (2)
 http://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8
 #EXTINF:-1 tvg-name="SAT.1 HD (2)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Neues_Sat._1_Logo_transparent.png/960px-Neues_Sat._1_Logo_transparent.png" group-title="Deutsche Sender",SAT.1 HD (2)
-http://88.212.7.11/live/test_sat_eins_tizen/playlist.m3u8
+https://dash2.antik.sk/live/test_sat_eins_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="ProSieben HD (2)" tvg-logo="https://i.imgur.com/zZOk3nh.png" group-title="Deutsche Sender",ProSieben HD (2)
-http://88.212.7.14/live/test_pro_sieben_tizen/playlist.m3u8
+https://dash2.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="kabel eins HD (2)" tvg-logo="https://i.imgur.com/6pulSHZ.png" group-title="Deutsche Sender",kabel eins HD (2)
-http://88.212.7.14/live/test_kabel_eins_tizen/playlist.m3u8
+https://dash2.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="arte HD (2)" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/artehd.png" group-title="Deutsche Sender",arte HD (2)
 http://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/master.m3u8
 #EXTINF:-1 tvg-name="3sat HD (2)" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/3sat.png" group-title="Deutsche Sender",3sat HD (2)
@@ -361,7 +361,7 @@ http://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
 #EXTINF:-1 tvg-name="BR Fernsehen HD (2)" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/brhd.png" group-title="Deutsche Sender",BR Fernsehen HD (2)
 http://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
 #EXTINF:-1 tvg-name="SWR HD (2)" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/swrhd.png" group-title="Deutsche Sender",SWR HD (2)
-http://88.212.7.14/live/test_swr_tizen/playlist.m3u8
+https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
 #EXTINF:-1 tvg-name="MDR HD (2)" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/mdrhd.png" group-title="Deutsche Sender",MDR HD (2)
 http://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8
 #EXTINF:-1 tvg-name="hr-fernsehen HD (2)" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/hr.png" group-title="Deutsche Sender",hr-fernsehen HD (2)
@@ -369,7 +369,7 @@ http://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8
 #EXTINF:-1 tvg-name="rbb HD (2)" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rbbhd.png" group-title="Deutsche Sender",rbb HD (2)
 http://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8
 #EXTINF:-1 tvg-name="WELT HD (2)" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/welt.png" group-title="Deutsche Sender",WELT HD (2)
-https://welt.personalstream.tv/v1/master.m3u8
+http://w-live2weltcms.akamaized.net/hls/live/2041019/Welt-LivePGM/index.m3u8
 #EXTINF:-1 tvg-name="sixx HD (2)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sixx_Logo.svg/960px-Sixx_Logo.svg.png" group-title="Deutsche Sender",sixx HD (2)
 http://88.212.15.50/live/test_sixx_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="ARD-alpha HD (2)" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/ardalpha.png" group-title="Deutsche Sender",ARD-alpha HD (2)
@@ -427,7 +427,7 @@ http://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
 #EXTINF:-1 tvg-name="MDR HD (2)" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/mdrhd.png" group-title="Deutsche Klassik",MDR HD (2)
 http://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8
 #EXTINF:-1 tvg-name="SWR HD (2)" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/swrhd.png" group-title="Deutsche Klassik",SWR HD (2)
-http://88.212.7.14/live/test_swr_tizen/playlist.m3u8
+https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
 #EXTINF:-1 tvg-name="NDR HD (2)" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/ndrhd.png" group-title="Deutsche Klassik",NDR HD (2)
 http://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
 #EXTINF:-1 tvg-name="WDR HD (2)" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/wdrhd.png" group-title="Deutsche Klassik",WDR HD (2)
@@ -475,7 +475,7 @@ http://brevent.akamaized.net/hls/live/2028222/event_05/master.m3u8
 #EXTINF:-1 tvg-name="Живая природа HD" tvg-logo="https://i.imgur.com/9lHQPdN.png" group-title="Panorama HD",Живая природа HD
 https://stream3.cinerama.uz/1411/index.m3u8
 #EXTINF:-1 tvg-name="Travel Channel HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Travel_Channel_logo-cerulean_blue.png/960px-Travel_Channel_logo-cerulean_blue.png" group-title="Panorama HD",Travel Channel HD
-http://88.212.7.14/live/travel_hun/index.m3u8
+http://88.212.15.50/live/travel_hun/index.m3u8
 #EXTINF:-1 tvg-name="Love Nature HD" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Panorama HD",Love Nature HD
 http://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 #EXTINF:-1 tvg-name="NatureTime HD" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Panorama HD",NatureTime HD
@@ -485,11 +485,11 @@ http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-name="viju Explore HD" tvg-logo="https://ngrch.github.io/iptv/logos/viju_explore.png" group-title="Panorama HD",viju Explore HD
 http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Animal Planet HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Panorama HD",Animal Planet HD
-http://88.212.7.14/live/animal_hun/index.m3u8
+http://88.212.15.50/live/animal_hun/index.m3u8
 #EXTINF:-1 tvg-name="National Geographic Wild HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Panorama HD",National Geographic Wild HD
-http://88.212.7.14/live/ngw_hun/index.m3u8
+http://88.212.15.50/live/ngw_hun/index.m3u8
 #EXTINF:-1 tvg-name="BBC Earth HD" tvg-logo="https://bbcearth.ca/wp-content/uploads/2024/02/BBCEarth_Logo-1.png" group-title="Panorama HD",BBC Earth HD
-http://88.212.7.14/live/bbce_hun/index.m3u8
+http://88.212.15.50/live/bbce_hun/index.m3u8
 #EXTINF:-1 tvg-name="Outside TV HD" tvg-logo="https://i.imgur.com/0UMmG41.png" group-title="Panorama HD",Outside TV HD
 http://outsidetv-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Waypoint TV HD" tvg-logo="https://i.imgur.com/9vvlJN9.png" group-title="Panorama HD",Waypoint TV HD
@@ -503,7 +503,7 @@ http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
 #EXTINF:-1 tvg-name="Живая природа HD (2)" tvg-logo="https://i.imgur.com/9lHQPdN.png" group-title="Panorama HD",Живая природа HD (2)
 https://stream3.cinerama.uz/1411/index.m3u8
 #EXTINF:-1 tvg-name="Travel Channel HD (2)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Travel_Channel_logo-cerulean_blue.png/960px-Travel_Channel_logo-cerulean_blue.png" group-title="Panorama HD",Travel Channel HD (2)
-http://88.212.7.14/live/travel_hun/index.m3u8
+http://88.212.15.50/live/travel_hun/index.m3u8
 #EXTINF:-1 tvg-name="viju Nature HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/viju_nature.png" group-title="Panorama HD",viju Nature HD (2)
 https://stream3.cinerama.uz/1228/index.m3u8
 #EXTINF:-1 tvg-name="viju Explore HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/viju_explore.png" group-title="Panorama HD",viju Explore HD (2)
