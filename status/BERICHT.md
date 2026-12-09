@@ -1,17 +1,17 @@
 # Stream-Bericht
 
-**Datum:** 08.12.2026, 04:05 UTC
+**Datum:** 09.12.2026, 01:13 UTC
 
-**Geprüft:** 294 Sender · **OK:** 247 · **Fehler:** 47
+**Geprüft:** 294 Sender · **OK:** 245 · **Fehler:** 49
 
 ## Ergebnis nach Gruppe
 
 | Gruppe | OK | Fehler |
 | --- | ---: | ---: |
-| Russische Sender | 70 | 1 |
-| Russische Filme | 49 | 4 |
-| Comedy | 14 | 1 |
-| Russische Musik | 7 | 2 |
+| Russische Sender | 69 | 2 |
+| Russische Filme | 48 | 5 |
+| Comedy | 15 | 0 |
+| Russische Musik | 6 | 3 |
 | Deutsche Sender | 34 | 28 |
 | Deutsche Serien | 5 | 0 |
 | Deutsche Klassik | 16 | 9 |
@@ -24,10 +24,12 @@
 
 ## Fehlerhafte Sender
 
-- **ТНТ4 HD (2)** (Russische Sender) — HTTP 503
-- **Твое ТВ Юмор** (Comedy) — Zeitüberschreitung
-- **Classic Music HD** (Russische Musik) — Zeitüberschreitung
-- **Classic Music HD (2)** (Russische Musik) — Zeitüberschreitung
+- **viju+ Premiere HD** (Russische Filme) — Zeitüberschreitung
+- **Домашний HD** (Russische Sender) — HTTP 404
+- **Пятый канал** (Russische Sender) — Zeitüberschreitung
+- **Classic Music HD** (Russische Musik) — HTTP 404
+- **Bridge Deluxe HD** (Russische Musik) — Zeitüberschreitung
+- **Classic Music HD (2)** (Russische Musik) — HTTP 404
 - **ZDF HD** (Deutsche Sender) — HTTP 403
 - **VOX** (Deutsche Sender) — Zeitüberschreitung
 - **RTLZWEI** (Deutsche Sender) — Zeitüberschreitung
@@ -67,10 +69,10 @@
 - **rbb HD (2)** (Deutsche Klassik) — HTTP 403
 - **Folx Music Television HD** (Deutsche Musik) — HTTP 403
 - **Folx Music Television HD (2)** (Deutsche Musik) — HTTP 403
-- **City Eden KinoAsia HD** (Russische Filme) — Zeitüberschreitung
-- **City Eden KinoDetektiv HD** (Russische Filme) — Zeitüberschreitung
-- **City Eden KinoFantastika HD** (Russische Filme) — Zeitüberschreitung
-- **City Eden KinoMistika HD** (Russische Filme) — Zeitüberschreitung
+- **City Eden KinoAsia HD** (Russische Filme) — HTTP 404
+- **City Eden KinoDetektiv HD** (Russische Filme) — HTTP 404
+- **City Eden KinoFantastika HD** (Russische Filme) — HTTP 404
+- **City Eden KinoMistika HD** (Russische Filme) — HTTP 404
 
 ---
 
