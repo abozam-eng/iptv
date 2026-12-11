@@ -1,17 +1,17 @@
 # Stream-Bericht
 
-**Datum:** 10.12.2026, 05:34 UTC
+**Datum:** 11.12.2026, 07:30 UTC
 
-**Geprüft:** 294 Sender · **OK:** 242 · **Fehler:** 52
+**Geprüft:** 294 Sender · **OK:** 254 · **Fehler:** 40
 
 ## Ergebnis nach Gruppe
 
 | Gruppe | OK | Fehler |
 | --- | ---: | ---: |
-| Russische Sender | 66 | 5 |
-| Russische Filme | 48 | 5 |
+| Russische Sender | 70 | 1 |
+| Russische Filme | 53 | 0 |
 | Comedy | 15 | 0 |
-| Russische Musik | 6 | 3 |
+| Russische Musik | 9 | 0 |
 | Deutsche Sender | 34 | 28 |
 | Deutsche Serien | 5 | 0 |
 | Deutsche Klassik | 16 | 9 |
@@ -24,15 +24,7 @@
 
 ## Fehlerhafte Sender
 
-- **viju+ Premiere HD** (Russische Filme) — Zeitüberschreitung
-- **Звезда HD (2)** (Russische Sender) — Verbindung fehlgeschlagen
-- **Звезда HD (3)** (Russische Sender) — Verbindung fehlgeschlagen
-- **Домашний HD** (Russische Sender) — HTTP 404
 - **Пятый канал** (Russische Sender) — Zeitüberschreitung
-- **Eurosport 1 HD** (Russische Sender) — Zeitüberschreitung
-- **Classic Music HD** (Russische Musik) — HTTP 404
-- **Bridge Deluxe HD** (Russische Musik) — Zeitüberschreitung
-- **Classic Music HD (2)** (Russische Musik) — HTTP 404
 - **ZDF HD** (Deutsche Sender) — HTTP 403
 - **VOX** (Deutsche Sender) — Zeitüberschreitung
 - **RTLZWEI** (Deutsche Sender) — Zeitüberschreitung
@@ -72,10 +64,6 @@
 - **rbb HD (2)** (Deutsche Klassik) — HTTP 403
 - **Folx Music Television HD** (Deutsche Musik) — HTTP 403
 - **Folx Music Television HD (2)** (Deutsche Musik) — HTTP 403
-- **.red HD** (Russische Filme) — Zeitüberschreitung
-- **.red HD (2)** (Russische Filme) — Zeitüberschreitung
-- **City Eden KinoDetektiv HD** (Russische Filme) — HTTP 404
-- **City Eden KinoFantastika HD** (Russische Filme) — HTTP 404
 
 ---
 
