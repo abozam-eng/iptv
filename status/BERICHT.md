@@ -1,15 +1,15 @@
 # Stream-Bericht
 
-**Datum:** 11.12.2026, 07:30 UTC
+**Datum:** 12.12.2026, 07:28 UTC
 
-**Geprüft:** 294 Sender · **OK:** 254 · **Fehler:** 40
+**Geprüft:** 294 Sender · **OK:** 253 · **Fehler:** 41
 
 ## Ergebnis nach Gruppe
 
 | Gruppe | OK | Fehler |
 | --- | ---: | ---: |
 | Russische Sender | 70 | 1 |
-| Russische Filme | 53 | 0 |
+| Russische Filme | 52 | 1 |
 | Comedy | 15 | 0 |
 | Russische Musik | 9 | 0 |
 | Deutsche Sender | 34 | 28 |
@@ -64,6 +64,7 @@
 - **rbb HD (2)** (Deutsche Klassik) — HTTP 403
 - **Folx Music Television HD** (Deutsche Musik) — HTTP 403
 - **Folx Music Television HD (2)** (Deutsche Musik) — HTTP 403
+- **.black HD** (Russische Filme) — HTTP 404
 
 ---
 
