@@ -1,18 +1,18 @@
 # Stream-Bericht
 
-**Datum:** 14.12.2026, 05:30 UTC
+**Datum:** 15.12.2026, 11:54 UTC
 
-**Geprüft:** 294 Sender · **OK:** 249 · **Fehler:** 45
+**Geprüft:** 294 Sender · **OK:** 241 · **Fehler:** 53
 
 ## Ergebnis nach Gruppe
 
 | Gruppe | OK | Fehler |
 | --- | ---: | ---: |
-| Russische Sender | 70 | 1 |
-| Russische Filme | 50 | 3 |
+| Russische Sender | 69 | 2 |
+| Russische Filme | 41 | 12 |
 | Comedy | 15 | 0 |
-| Russische Musik | 9 | 0 |
-| Deutsche Sender | 34 | 28 |
+| Russische Musik | 7 | 2 |
+| Deutsche Sender | 36 | 26 |
 | Deutsche Serien | 5 | 0 |
 | Deutsche Klassik | 16 | 9 |
 | Deutsche Musik | 13 | 2 |
@@ -20,13 +20,18 @@
 | 4K | 8 | 0 |
 | Russische Serien | 3 | 0 |
 | Russische Klassik | 3 | 0 |
-| 18+ | 2 | 2 |
+| 18+ | 4 | 0 |
 
 ## Fehlerhafte Sender
 
-- **viju TV1000 HD (2)** (Russische Filme) — HTTP 404
+- **Мужское кино HD** (Russische Filme) — HTTP 404
+- **Кинохит HD (2)** (Russische Filme) — HTTP 404
+- **Киноужас HD (2)** (Russische Filme) — HTTP 404
 - **viju+ Premiere HD (2)** (Russische Filme) — Zeitüberschreitung
 - **Пятый канал** (Russische Sender) — Zeitüberschreitung
+- **Eurosport 1 HD** (Russische Sender) — Zeitüberschreitung
+- **Classic Music HD** (Russische Musik) — HTTP 503
+- **Classic Music HD (2)** (Russische Musik) — HTTP 503
 - **ZDF HD** (Deutsche Sender) — HTTP 403
 - **VOX** (Deutsche Sender) — HTTP 441
 - **RTLZWEI** (Deutsche Sender) — HTTP 441
@@ -36,7 +41,6 @@
 - **phoenix HD** (Deutsche Sender) — HTTP 403
 - **ZDFneo HD** (Deutsche Sender) — HTTP 403
 - **ZDFinfo HD** (Deutsche Sender) — HTTP 403
-- **ONE HD** (Deutsche Sender) — HTTP 403
 - **SWR HD** (Deutsche Sender) — HTTP 403
 - **MDR HD** (Deutsche Sender) — HTTP 403
 - **rbb HD** (Deutsche Sender) — HTTP 403
@@ -50,7 +54,6 @@
 - **phoenix HD (2)** (Deutsche Sender) — HTTP 403
 - **ZDFneo HD (2)** (Deutsche Sender) — HTTP 403
 - **ZDFinfo HD (2)** (Deutsche Sender) — HTTP 403
-- **ONE HD (2)** (Deutsche Sender) — HTTP 403
 - **MDR HD (2)** (Deutsche Sender) — HTTP 403
 - **rbb HD (2)** (Deutsche Sender) — HTTP 403
 - **WELT HD (2)** (Deutsche Sender) — HTTP 401
@@ -67,8 +70,13 @@
 - **Folx Music Television HD** (Deutsche Musik) — HTTP 403
 - **Folx Music Television HD (2)** (Deutsche Musik) — HTTP 403
 - **.black HD** (Russische Filme) — HTTP 404
-- **Miami TV Jenny Live HD** (18+) — Zeitüberschreitung
-- **Miami TV Mexico HD** (18+) — Zeitüberschreitung
+- **.red HD** (Russische Filme) — Zeitüberschreitung
+- **.red HD (2)** (Russische Filme) — Zeitüberschreitung
+- **City Eden KinoAsia HD** (Russische Filme) — HTTP 503
+- **City Eden KinoDetektiv HD** (Russische Filme) — HTTP 503
+- **City Eden KinoFantastika HD** (Russische Filme) — HTTP 503
+- **City Eden KinoMistika HD** (Russische Filme) — HTTP 503
+- **Dom Kino Premium HD** (Russische Filme) — HTTP 403
 
 ---
 
