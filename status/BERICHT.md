@@ -1,22 +1,22 @@
 # Stream-Bericht
 
-**Datum:** 15.12.2026, 11:54 UTC
+**Datum:** 16.12.2026, 07:19 UTC
 
-**Geprüft:** 294 Sender · **OK:** 241 · **Fehler:** 53
+**Geprüft:** 294 Sender · **OK:** 245 · **Fehler:** 49
 
 ## Ergebnis nach Gruppe
 
 | Gruppe | OK | Fehler |
 | --- | ---: | ---: |
-| Russische Sender | 69 | 2 |
-| Russische Filme | 41 | 12 |
+| Russische Sender | 70 | 1 |
+| Russische Filme | 47 | 6 |
 | Comedy | 15 | 0 |
 | Russische Musik | 7 | 2 |
-| Deutsche Sender | 36 | 26 |
+| Deutsche Sender | 34 | 28 |
 | Deutsche Serien | 5 | 0 |
 | Deutsche Klassik | 16 | 9 |
 | Deutsche Musik | 13 | 2 |
-| Panorama HD | 21 | 0 |
+| Panorama HD | 20 | 1 |
 | 4K | 8 | 0 |
 | Russische Serien | 3 | 0 |
 | Russische Klassik | 3 | 0 |
@@ -24,12 +24,8 @@
 
 ## Fehlerhafte Sender
 
-- **Мужское кино HD** (Russische Filme) — HTTP 404
-- **Кинохит HD (2)** (Russische Filme) — HTTP 404
-- **Киноужас HD (2)** (Russische Filme) — HTTP 404
 - **viju+ Premiere HD (2)** (Russische Filme) — Zeitüberschreitung
 - **Пятый канал** (Russische Sender) — Zeitüberschreitung
-- **Eurosport 1 HD** (Russische Sender) — Zeitüberschreitung
 - **Classic Music HD** (Russische Musik) — HTTP 503
 - **Classic Music HD (2)** (Russische Musik) — HTTP 503
 - **ZDF HD** (Deutsche Sender) — HTTP 403
@@ -41,6 +37,7 @@
 - **phoenix HD** (Deutsche Sender) — HTTP 403
 - **ZDFneo HD** (Deutsche Sender) — HTTP 403
 - **ZDFinfo HD** (Deutsche Sender) — HTTP 403
+- **ONE HD** (Deutsche Sender) — HTTP 403
 - **SWR HD** (Deutsche Sender) — HTTP 403
 - **MDR HD** (Deutsche Sender) — HTTP 403
 - **rbb HD** (Deutsche Sender) — HTTP 403
@@ -54,6 +51,7 @@
 - **phoenix HD (2)** (Deutsche Sender) — HTTP 403
 - **ZDFneo HD (2)** (Deutsche Sender) — HTTP 403
 - **ZDFinfo HD (2)** (Deutsche Sender) — HTTP 403
+- **ONE HD (2)** (Deutsche Sender) — HTTP 403
 - **MDR HD (2)** (Deutsche Sender) — HTTP 403
 - **rbb HD (2)** (Deutsche Sender) — HTTP 403
 - **WELT HD (2)** (Deutsche Sender) — HTTP 401
@@ -69,9 +67,7 @@
 - **rbb HD (2)** (Deutsche Klassik) — HTTP 403
 - **Folx Music Television HD** (Deutsche Musik) — HTTP 403
 - **Folx Music Television HD (2)** (Deutsche Musik) — HTTP 403
-- **.black HD** (Russische Filme) — HTTP 404
-- **.red HD** (Russische Filme) — Zeitüberschreitung
-- **.red HD (2)** (Russische Filme) — Zeitüberschreitung
+- **Love Nature HD** (Panorama HD) — Zeitüberschreitung
 - **City Eden KinoAsia HD** (Russische Filme) — HTTP 503
 - **City Eden KinoDetektiv HD** (Russische Filme) — HTTP 503
 - **City Eden KinoFantastika HD** (Russische Filme) — HTTP 503
