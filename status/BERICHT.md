@@ -1,8 +1,8 @@
 # Stream-Bericht
 
-**Datum:** 16.12.2026, 07:19 UTC
+**Datum:** 16.12.2026, 22:31 UTC
 
-**Geprüft:** 294 Sender · **OK:** 245 · **Fehler:** 49
+**Geprüft:** 294 Sender · **OK:** 246 · **Fehler:** 48
 
 ## Ergebnis nach Gruppe
 
@@ -16,7 +16,7 @@
 | Deutsche Serien | 5 | 0 |
 | Deutsche Klassik | 16 | 9 |
 | Deutsche Musik | 13 | 2 |
-| Panorama HD | 20 | 1 |
+| Panorama HD | 21 | 0 |
 | 4K | 8 | 0 |
 | Russische Serien | 3 | 0 |
 | Russische Klassik | 3 | 0 |
@@ -67,7 +67,6 @@
 - **rbb HD (2)** (Deutsche Klassik) — HTTP 403
 - **Folx Music Television HD** (Deutsche Musik) — HTTP 403
 - **Folx Music Television HD (2)** (Deutsche Musik) — HTTP 403
-- **Love Nature HD** (Panorama HD) — Zeitüberschreitung
 - **City Eden KinoAsia HD** (Russische Filme) — HTTP 503
 - **City Eden KinoDetektiv HD** (Russische Filme) — HTTP 503
 - **City Eden KinoFantastika HD** (Russische Filme) — HTTP 503
