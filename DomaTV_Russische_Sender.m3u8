@@ -264,8 +264,10 @@ http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="100% Классика HD (2)" tvg-logo="https://i.imgur.com/aASNpKq.png" group-title="Russische Musik",100% Классика HD (2)
 https://stream.smotrim.ru/hls3/fasttv03/playlist_3.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-name="Classic Music HD" tvg-logo="https://i.imgur.com/l7BE8l6.png" group-title="Russische Musik",Classic Music HD
-http://cityeden.catcast.tv/content/47400/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="Music Box Classic HD" tvg-logo="https://i.imgur.com/l7BE8l6.png" group-title="Russische Musik",Music Box Classic HD
+http://88.212.15.50/live/mb_classic/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="Music Box Classic HD (2)" tvg-logo="https://i.imgur.com/l7BE8l6.png" group-title="Russische Musik",Music Box Classic HD (2)
+http://88.212.7.14/live/mb_classic/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="МузСоюз HD" tvg-logo="https://i.imgur.com/Puk1Bhx.png" group-title="Russische Musik",МузСоюз HD
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="МузСоюз HD (2)" tvg-logo="https://i.imgur.com/Puk1Bhx.png" group-title="Russische Musik",МузСоюз HD (2)
@@ -388,8 +390,10 @@ http://w-live2weltcms.akamaized.net/hls/live/2041019/Welt-LivePGM/index.m3u8
 http://88.212.15.50/live/test_sixx_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="sixx HD (2)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sixx_Logo.svg/960px-Sixx_Logo.svg.png" group-title="Deutsche Sender",sixx HD (2)
 http://88.212.7.14/live/test_sixx_tizen/playlist.m3u8
-#EXTINF:-1 tvg-name="ProSieben MAXX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/ProSieben_MAXX_Logo.svg/960px-ProSieben_MAXX_Logo.svg.png" group-title="Deutsche Sender",ProSieben MAXX
-https://s6.hopslan.com/pro7maxxX/index.m3u8
+#EXTINF:-1 tvg-country="DE" tvg-name="N24 Doku HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/N24_Doku_Logo_2016.svg/512px-N24_Doku_Logo_2016.svg.png" group-title="Deutsche Sender",N24 Doku HD
+https://jmp2.uk/plu-60080e8a4bf36000076a81b1.m3u8
+#EXTINF:-1 tvg-country="DE" tvg-name="N24 Doku HD (2)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/N24_Doku_Logo_2016.svg/512px-N24_Doku_Logo_2016.svg.png" group-title="Deutsche Sender",N24 Doku HD (2)
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60080e8a4bf36000076a81b1/master.m3u8?advertisingId=&appName=web&appVersion=unknown&deviceDNT=0&deviceId=123456&deviceLat=52.52&deviceLon=13.40&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&serverSideAds=false
 #EXTINF:-1 tvg-name="SAT.1 Gold" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png" group-title="Deutsche Sender",SAT.1 Gold
 https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="SAT.1 Gold (2)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png" group-title="Deutsche Sender",SAT.1 Gold (2)
@@ -560,8 +564,10 @@ https://event.pull.hebtv.com/live/live101.m3u8
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 #EXTINF:-1 tvg-name="Love Nature 4K (2)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3400003IP_20260421T142045SQUARE.png" group-title="4K",Love Nature 4K (2)
 https://jmp2.uk/stvp-USBA3400003IP
-#EXTINF:-1 tvg-name="tvN 환혼 4K" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC4500001A5_20260422T013953SQUARE.png" group-title="4K",tvN 환혼 4K
-https://jmp2.uk/stvp-KRBC4500001A5
+#EXTINF:-1 tvg-country="INT" tvg-name="Travelxp 4K" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Travelxp_logo.svg/512px-Travelxp_logo.svg.png" group-title="4K",Travelxp 4K
+http://88.212.7.14/live/travel_xp_4k/index.m3u8
+#EXTINF:-1 tvg-country="INT" tvg-name="Travelxp 4K (2)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Travelxp_logo.svg/512px-Travelxp_logo.svg.png" group-title="4K",Travelxp 4K (2)
+http://88.212.15.50/live/travel_xp_4k/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name=".black HD" tvg-logo="https://i.imgur.com/Q4A6ci4.png" group-title="Russische Filme",.black HD
 http://46.244.99.71:8181/stream/35/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name=".black HD (2)" tvg-logo="https://i.imgur.com/Q4A6ci4.png" group-title="Russische Filme",.black HD (2)
@@ -572,14 +578,16 @@ http://178.134.1.158:8081/red/index.m3u8
 https://stream3.cinerama.uz/1444/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Bollywood HD (2)" tvg-logo="https://i.imgur.com/YLQRnXt.png" group-title="Russische Filme",Bollywood HD (2)
 http://176.113.48.221:8986/71
-#EXTINF:-1 tvg-country="RU" tvg-name="City Eden KinoAsia HD" tvg-logo="https://i.imgur.com/gaket4B.png" group-title="Russische Filme",City Eden KinoAsia HD
-http://cityeden.catcast.tv/content/34393/index.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-name="City Eden KinoDetektiv HD" tvg-logo="https://i.imgur.com/I64FeIO.png" group-title="Russische Filme",City Eden KinoDetektiv HD
-https://cityeden.catcast.tv/content/41327/index.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-name="City Eden KinoFantastika HD" tvg-logo="https://i.imgur.com/I64FeIO.png" group-title="Russische Filme",City Eden KinoFantastika HD
-http://cityeden.catcast.tv/content/45268/index.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-name="City Eden KinoMistika HD" tvg-logo="https://i.imgur.com/gaket4B.png" group-title="Russische Filme",City Eden KinoMistika HD
-https://cityeden.catcast.tv/content/40783/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="Русский Роман" tvg-logo="https://i.imgur.com/gaket4B.png" group-title="Russische Filme",Русский Роман
+http://vod.tuva.ru/rusroman/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="Русский Роман (2)" tvg-logo="https://i.imgur.com/gaket4B.png" group-title="Russische Filme",Русский Роман (2)
+http://176.113.48.221:8986/43
+#EXTINF:-1 tvg-country="RU" tvg-name="Русский Детектив" tvg-logo="https://i.imgur.com/I64FeIO.png" group-title="Russische Filme",Русский Детектив
+http://176.113.48.221:8986/45
+#EXTINF:-1 tvg-country="RU" tvg-name="Русский Бестселлер" tvg-logo="https://i.imgur.com/I64FeIO.png" group-title="Russische Filme",Русский Бестселлер
+http://176.113.48.221:8986/44
+#EXTINF:-1 tvg-country="RU" tvg-name="Родное Кино" tvg-logo="https://i.imgur.com/gaket4B.png" group-title="Russische Filme",Родное Кино
+http://176.113.48.221:8986/33
 #EXTINF:-1 tvg-country="RU" tvg-name="Dom Kino Premium HD" tvg-logo="https://i.imgur.com/nNjMyAq.png" group-title="Russische Filme",Dom Kino Premium HD
 http://s2.00x00.es/10126/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-country="RU" tvg-name="Dorama HD" tvg-logo="https://i.imgur.com/gaket4B.png" group-title="Russische Filme",Dorama HD
@@ -614,13 +622,15 @@ https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Союзмультфильм HD" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/1/13/Soyuzmultfilm_Logo%282%29.svg/330px-Soyuzmultfilm_Logo%282%29.svg.png" group-title="Russische Klassik",Союзмультфильм HD
 http://194.26.229.213/souzmultfilm/index.m3u8
-#EXTINF:-1 tvg-country="US" tvg-name="Miami TV Jenny Live HD" tvg-logo="https://i.imgur.com/3vsBZI3.png" group-title="18+",Miami TV Jenny Live HD
-https://59ec5453559f0.streamlock.net/JennyLive/JennyLive/playlist.m3u8
-#EXTINF:-1 tvg-country="MX" tvg-name="Miami TV Mexico HD" tvg-logo="https://i.imgur.com/MpQtdTb.png" group-title="18+",Miami TV Mexico HD
-https://59ec5453559f0.streamlock.net/mexicotv/smil:miamitvmexico/playlist.m3u8
+#EXTINF:-1 tvg-country="BG" tvg-name="Code Fashion TV HD" tvg-logo="https://i.imgur.com/3vsBZI3.png" group-title="18+",Code Fashion TV HD
+https://cdn2.invivo.bg/Codefashion_5500/index.m3u8
+#EXTINF:-1 tvg-country="DE" tvg-name="DELUXE MUSIC DANCE HD" tvg-logo="https://i.imgur.com/MpQtdTb.png" group-title="18+",DELUXE MUSIC DANCE HD
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-name="DMF HD" tvg-logo="https://i.imgur.com/cqKFF8A.png" group-title="18+",DMF HD
 https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-name="DMF HD (2)" tvg-logo="https://i.imgur.com/cqKFF8A.png" group-title="18+",DMF HD (2)
 http://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Music Box Sexy HD" tvg-logo="https://i.imgur.com/cqKFF8A.png" group-title="18+",Music Box Sexy HD
 http://88.212.15.50/live/mb_sexy/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="Music Box Sexy HD (2)" tvg-logo="https://i.imgur.com/cqKFF8A.png" group-title="18+",Music Box Sexy HD (2)
+http://88.212.7.14/live/mb_sexy/index.m3u8
