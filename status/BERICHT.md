@@ -1,77 +1,65 @@
 # Stream-Bericht
 
-**Datum:** 16.12.2026, 22:31 UTC
+**Datum:** 17.12.2026, 19:36 UTC
 
-**Geprüft:** 294 Sender · **OK:** 246 · **Fehler:** 48
+**Geprüft:** 326 Sender · **OK:** 291 · **Fehler:** 35
 
 ## Ergebnis nach Gruppe
 
 | Gruppe | OK | Fehler |
 | --- | ---: | ---: |
-| Russische Sender | 70 | 1 |
-| Russische Filme | 47 | 6 |
-| Comedy | 15 | 0 |
-| Russische Musik | 7 | 2 |
-| Deutsche Sender | 34 | 28 |
-| Deutsche Serien | 5 | 0 |
-| Deutsche Klassik | 16 | 9 |
-| Deutsche Musik | 13 | 2 |
-| Panorama HD | 21 | 0 |
-| 4K | 8 | 0 |
+| Russische Sender | 68 | 4 |
+| Russische Filme | 58 | 2 |
+| Comedy | 19 | 0 |
+| Russische Musik | 9 | 0 |
+| Deutsche Sender | 49 | 23 |
+| Deutsche Serien | 6 | 0 |
+| Deutsche Klassik | 10 | 5 |
+| Deutsche Musik | 12 | 1 |
+| Panorama HD | 27 | 0 |
+| 4K | 12 | 0 |
 | Russische Serien | 3 | 0 |
 | Russische Klassik | 3 | 0 |
-| 18+ | 4 | 0 |
+| 18+ | 6 | 0 |
+| Erotik | 9 | 0 |
 
 ## Fehlerhafte Sender
 
-- **viju+ Premiere HD (2)** (Russische Filme) — Zeitüberschreitung
-- **Пятый канал** (Russische Sender) — Zeitüberschreitung
-- **Classic Music HD** (Russische Musik) — HTTP 503
-- **Classic Music HD (2)** (Russische Musik) — HTTP 503
+- **ТВ-3 HD (2)** (Russische Sender) — HTTP 403
+- **Феникс плюс Кино HD (2)** (Russische Filme) — HTTP 403
+- **Пятый канал (2)** (Russische Sender) — HTTP 404
+- **Матч! Премьер** (Russische Sender) — HTTP 403
+- **RT Doc HD** (Russische Sender) — HTTP 404
 - **ZDF HD** (Deutsche Sender) — HTTP 403
-- **VOX** (Deutsche Sender) — HTTP 441
-- **RTLZWEI** (Deutsche Sender) — HTTP 441
-- **SUPER RTL** (Deutsche Sender) — HTTP 441
-- **arte HD** (Deutsche Sender) — HTTP 403
-- **3sat HD** (Deutsche Sender) — HTTP 403
-- **phoenix HD** (Deutsche Sender) — HTTP 403
-- **ZDFneo HD** (Deutsche Sender) — HTTP 403
-- **ZDFinfo HD** (Deutsche Sender) — HTTP 403
-- **ONE HD** (Deutsche Sender) — HTTP 403
-- **SWR HD** (Deutsche Sender) — HTTP 403
-- **MDR HD** (Deutsche Sender) — HTTP 403
-- **rbb HD** (Deutsche Sender) — HTTP 403
-- **WELT HD** (Deutsche Sender) — HTTP 403
-- **ProSieben MAXX** (Deutsche Sender) — HTTP 441
-- **Radio Bremen TV HD** (Deutsche Sender) — HTTP 403
 - **ZDF HD (2)** (Deutsche Sender) — HTTP 403
 - **SAT.1 HD (2)** (Deutsche Sender) — Zeitüberschreitung
+- **arte HD** (Deutsche Sender) — HTTP 403
 - **arte HD (2)** (Deutsche Sender) — HTTP 403
+- **3sat HD** (Deutsche Sender) — HTTP 403
 - **3sat HD (2)** (Deutsche Sender) — HTTP 403
+- **phoenix HD** (Deutsche Sender) — HTTP 403
 - **phoenix HD (2)** (Deutsche Sender) — HTTP 403
+- **ZDFneo HD** (Deutsche Sender) — HTTP 403
 - **ZDFneo HD (2)** (Deutsche Sender) — HTTP 403
 - **ZDFinfo HD (2)** (Deutsche Sender) — HTTP 403
+- **ONE HD** (Deutsche Sender) — HTTP 403
 - **ONE HD (2)** (Deutsche Sender) — HTTP 403
+- **SWR HD** (Deutsche Sender) — HTTP 403
+- **MDR HD** (Deutsche Sender) — HTTP 403
 - **MDR HD (2)** (Deutsche Sender) — HTTP 403
+- **rbb HD** (Deutsche Sender) — HTTP 403
 - **rbb HD (2)** (Deutsche Sender) — HTTP 403
-- **WELT HD (2)** (Deutsche Sender) — HTTP 401
+- **WELT HD** (Deutsche Sender) — HTTP 401
+- **WELT HD (2)** (Deutsche Sender) — HTTP 403
+- **Radio Bremen TV HD** (Deutsche Sender) — HTTP 403
 - **Radio Bremen TV HD (2)** (Deutsche Sender) — HTTP 403
 - **3sat HD** (Deutsche Klassik) — HTTP 403
 - **arte HD** (Deutsche Klassik) — HTTP 403
 - **MDR HD** (Deutsche Klassik) — HTTP 403
 - **SWR HD** (Deutsche Klassik) — HTTP 403
 - **rbb HD** (Deutsche Klassik) — HTTP 403
-- **3sat HD (2)** (Deutsche Klassik) — HTTP 403
-- **arte HD (2)** (Deutsche Klassik) — HTTP 403
-- **MDR HD (2)** (Deutsche Klassik) — HTTP 403
-- **rbb HD (2)** (Deutsche Klassik) — HTTP 403
 - **Folx Music Television HD** (Deutsche Musik) — HTTP 403
-- **Folx Music Television HD (2)** (Deutsche Musik) — HTTP 403
-- **City Eden KinoAsia HD** (Russische Filme) — HTTP 503
-- **City Eden KinoDetektiv HD** (Russische Filme) — HTTP 503
-- **City Eden KinoFantastika HD** (Russische Filme) — HTTP 503
-- **City Eden KinoMistika HD** (Russische Filme) — HTTP 503
-- **Dom Kino Premium HD** (Russische Filme) — HTTP 403
+- **Dorama HD (2)** (Russische Filme) — HTTP 403
 
 ---
 
