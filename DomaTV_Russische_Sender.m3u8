@@ -634,3 +634,21 @@ http://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
 http://88.212.15.50/live/mb_sexy/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Music Box Sexy HD (2)" tvg-logo="https://i.imgur.com/cqKFF8A.png" group-title="18+",Music Box Sexy HD (2)
 http://88.212.7.14/live/mb_sexy/index.m3u8
+#EXTINF:-1 tvg-country="INT" tvg-name="Babes TV HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Babes_TV.svg/revision/latest?cb=20211001144154" group-title="Erotik",Babes TV HD
+http://88.212.15.50/live/test_basbes_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-country="INT" tvg-name="Babes TV HD (2)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Babes_TV.svg/revision/latest?cb=20211001144154" group-title="Erotik",Babes TV HD (2)
+http://88.212.7.14/live/test_basbes_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-country="US" tvg-name="Playboy TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Playboy_TV_logo.svg/512px-Playboy_TV_logo.svg.png" group-title="Erotik",Playboy TV HD
+http://5.57.74.130:8000/play/a0c8/index.m3u8
+#EXTINF:-1 tvg-country="FR" tvg-name="FashionTV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/FashionTV_Logo.svg/512px-FashionTV_Logo.svg.png" group-title="Erotik",FashionTV HD
+https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="FashionTV HD (2)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/FashionTV_Logo.svg/512px-FashionTV_Logo.svg.png" group-title="Erotik",FashionTV HD (2)
+http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
+#EXTINF:-1 tvg-country="INT" tvg-name="Midnight Lust Music" tvg-logo="https://i.imgur.com/cqKFF8A.png" group-title="Erotik",Midnight Lust Music
+https://rpn3.bozztv.com/dvrfl07/ushba-midnightlustmusic/index.m3u8
+#EXTINF:-1 tvg-country="INT" tvg-name="FashionBox HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/FashionTV_Logo.svg/512px-FashionTV_Logo.svg.png" group-title="Erotik",FashionBox HD
+https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="World Fashion Channel HD" tvg-logo="https://i.imgur.com/3vsBZI3.png" group-title="Erotik",World Fashion Channel HD
+https://bl.rutube.ru/livestream/ee6a3d5ba98066c2aaace3c428a3170c/index.m3u8?s=mJNCklMh4JjmmopiQZzmTw&e=2097453996&scheme=https
+#EXTINF:-1 tvg-country="IT" tvg-name="Pluto TV Notti di Passione" tvg-logo="https://i.imgur.com/MpQtdTb.png" group-title="Erotik",Pluto TV Notti di Passione
+https://jmp2.uk/plu-6911c9704316999535eb21cf.m3u8
