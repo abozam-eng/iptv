@@ -590,3 +590,33 @@ https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
 https://bl.rutube.ru/livestream/ee6a3d5ba98066c2aaace3c428a3170c/index.m3u8?s=mJNCklMh4JjmmopiQZzmTw&e=2097453996&scheme=https
 #EXTINF:-1 tvg-country="IT" tvg-name="Pluto TV Notti di Passione" tvg-logo="https://i.imgur.com/MpQtdTb.png" group-title="Erotik",Pluto TV Notti di Passione
 https://jmp2.uk/plu-6911c9704316999535eb21cf.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="Smotrim 100% Gorkogo HD" group-title="Russische Filme",Smotrim 100% Gorkogo HD
+https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="Smotrim 100% Klassika HD" group-title="Russische Filme",Smotrim 100% Klassika HD
+https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="Star Family HD" group-title="Russische Filme",Star Family HD
+https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="Muzhskoy HD" group-title="Russische Filme",Muzhskoy HD
+https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="Bollywood HD" group-title="Russische Filme",Bollywood HD
+http://185.121.1.163:8083/Bollywood/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="Silk Way Cinema HD" group-title="Russische Filme",Silk Way Cinema HD
+https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
+#EXTINF:-1 tvg-country="DE" tvg-name="Moviedome HD" group-title="Deutsche Sender",Moviedome HD
+https://jmp2.uk/plu-615c1e5ce3039400070a0547.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="Tvoye TV Yumor HD" group-title="Comedy",Tvoye TV Yumor HD
+http://tvoetv.space:8080/tvoetv_humor/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="ANTENNA Comedy" group-title="Comedy",ANTENNA Comedy
+https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="ANTENNA Action Comedy" group-title="Comedy",ANTENNA Action Comedy
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-name="ANTENNA Horror Comedy" group-title="Comedy",ANTENNA Horror Comedy
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 tvg-country="US" tvg-name="AFV HD" group-title="Comedy",AFV HD
+https://linear-1208.frequency.stream/mt/vizio/1208/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-country="US" tvg-name="Anger Management Channel HD" group-title="Comedy",Anger Management Channel HD
+https://amg00353-lionsgatestudio-angermgmt-samsungau-o9jg9.amagi.tv/playlist/amg00353-lionsgatestudio-angermgmt-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-country="FR" tvg-name="Comedy Central France HD" group-title="Comedy",Comedy Central France HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-country="US" tvg-name="30A Ridiculous TV HD" group-title="Comedy",30A Ridiculous TV HD
+https://30a-tv.com/feeds/720p/63.m3u8
