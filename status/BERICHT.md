@@ -1,15 +1,15 @@
 # Stream-Bericht
 
-**Datum:** 20.12.2026, 19:09 UTC
+**Datum:** 21.12.2026, 22:26 UTC
 
-**Geprüft:** 326 Sender · **OK:** 274 · **Fehler:** 52
+**Geprüft:** 326 Sender · **OK:** 281 · **Fehler:** 45
 
 ## Ergebnis nach Gruppe
 
 | Gruppe | OK | Fehler |
 | --- | ---: | ---: |
 | Russische Sender | 60 | 12 |
-| Russische Filme | 49 | 11 |
+| Russische Filme | 56 | 4 |
 | Comedy | 19 | 0 |
 | Russische Musik | 9 | 0 |
 | Deutsche Sender | 49 | 23 |
@@ -28,7 +28,6 @@
 - **Первый канал HD** (Russische Sender) — Zeitüberschreitung
 - **ТНТ HD (2)** (Russische Sender) — Zeitüberschreitung
 - **ТВ-3 HD (2)** (Russische Sender) — HTTP 403
-- **Кинокомедия HD (2)** (Russische Filme) — Zeitüberschreitung
 - **Мосфильм. Золотая коллекция HD (2)** (Russische Filme) — Zeitüberschreitung
 - **Феникс плюс Кино HD (2)** (Russische Filme) — HTTP 403
 - **Домашний HD (2)** (Russische Sender) — Zeitüberschreitung
@@ -70,12 +69,6 @@
 - **rbb HD** (Deutsche Klassik) — HTTP 403
 - **Folx Music Television HD** (Deutsche Musik) — HTTP 403
 - **.black HD** (Russische Filme) — HTTP 404
-- **.black HD (2)** (Russische Filme) — Zeitüberschreitung
-- **Bollywood HD (2)** (Russische Filme) — Zeitüberschreitung
-- **Русский Роман (2)** (Russische Filme) — Zeitüberschreitung
-- **Русский Детектив** (Russische Filme) — Zeitüberschreitung
-- **Русский Бестселлер** (Russische Filme) — Zeitüberschreitung
-- **Родное Кино** (Russische Filme) — Zeitüberschreitung
 - **Dorama HD (2)** (Russische Filme) — HTTP 403
 
 ---
