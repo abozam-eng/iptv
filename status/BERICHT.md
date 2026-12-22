@@ -1,15 +1,15 @@
 # Stream-Bericht
 
-**Datum:** 21.12.2026, 22:26 UTC
+**Datum:** 22.12.2026, 20:44 UTC
 
-**Geprüft:** 326 Sender · **OK:** 281 · **Fehler:** 45
+**Geprüft:** 326 Sender · **OK:** 279 · **Fehler:** 47
 
 ## Ergebnis nach Gruppe
 
 | Gruppe | OK | Fehler |
 | --- | ---: | ---: |
 | Russische Sender | 60 | 12 |
-| Russische Filme | 56 | 4 |
+| Russische Filme | 54 | 6 |
 | Comedy | 19 | 0 |
 | Russische Musik | 9 | 0 |
 | Deutsche Sender | 49 | 23 |
@@ -29,6 +29,7 @@
 - **ТНТ HD (2)** (Russische Sender) — Zeitüberschreitung
 - **ТВ-3 HD (2)** (Russische Sender) — HTTP 403
 - **Мосфильм. Золотая коллекция HD (2)** (Russische Filme) — Zeitüberschreitung
+- **viju+ Premiere HD (2)** (Russische Filme) — HTTP 404
 - **Феникс плюс Кино HD (2)** (Russische Filme) — HTTP 403
 - **Домашний HD (2)** (Russische Sender) — Zeitüberschreitung
 - **СТС HD (2)** (Russische Sender) — Zeitüberschreitung
@@ -70,6 +71,7 @@
 - **Folx Music Television HD** (Deutsche Musik) — HTTP 403
 - **.black HD** (Russische Filme) — HTTP 404
 - **Dorama HD (2)** (Russische Filme) — HTTP 403
+- **Star Family HD** (Russische Filme) — Zeitüberschreitung
 
 ---
 
