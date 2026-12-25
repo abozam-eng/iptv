@@ -1,14 +1,14 @@
 # Stream-Bericht
 
-**Datum:** 24.12.2026, 20:30 UTC
+**Datum:** 25.12.2026, 20:27 UTC
 
-**Geprüft:** 326 Sender · **OK:** 281 · **Fehler:** 45
+**Geprüft:** 326 Sender · **OK:** 280 · **Fehler:** 46
 
 ## Ergebnis nach Gruppe
 
 | Gruppe | OK | Fehler |
 | --- | ---: | ---: |
-| Russische Sender | 61 | 11 |
+| Russische Sender | 60 | 12 |
 | Russische Filme | 56 | 4 |
 | Comedy | 19 | 0 |
 | Russische Musik | 9 | 0 |
@@ -38,6 +38,7 @@
 - **Матч! Премьер** (Russische Sender) — HTTP 403
 - **Матч! Премьер (2)** (Russische Sender) — Zeitüberschreitung
 - **Eurosport 1 HD (2)** (Russische Sender) — Zeitüberschreitung
+- **RU.TV HD** (Russische Sender) — HTTP 503
 - **ZDF HD** (Deutsche Sender) — HTTP 403
 - **ZDF HD (2)** (Deutsche Sender) — HTTP 403
 - **SAT.1 HD (2)** (Deutsche Sender) — Zeitüberschreitung
