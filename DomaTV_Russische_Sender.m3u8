@@ -4,8 +4,6 @@
 https://live.smotrim.ru/vgtrk/0/russia1-hd/1080p.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Россия 1 HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png" group-title="Russische Sender",Россия 1 HD (2)
 https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-name="Первый канал HD" tvg-logo="https://raw.githubusercontent.com/gnomba/iptv/main/img/pervy.png" group-title="Russische Sender",Первый канал HD
-http://91.205.196.7:8000/play/a014
 #EXTINF:-1 tvg-country="RU" tvg-name="Первый канал HD (2)" tvg-logo="https://raw.githubusercontent.com/gnomba/iptv/main/img/pervy.png" group-title="Russische Sender",Первый канал HD (2)
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=F9b_Ghaws4dMiwK1Txx5Dw&e=2067513304&scheme=https
 #EXTINF:-1 tvg-country="RU" tvg-name="НТВ HD" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png" group-title="Russische Sender",НТВ HD
@@ -18,8 +16,6 @@ https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
 https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="ТНТ HD" tvg-logo="https://ngrch.github.io/iptv/logos/tnt.png" group-title="Russische Sender",ТНТ HD
 https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=JTwJq1Qt3nhrVHiVIUvzgA&e=2069285049&scheme=https
-#EXTINF:-1 tvg-country="RU" tvg-name="ТНТ HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/tnt.png" group-title="Russische Sender",ТНТ HD (2)
-http://91.205.196.7:8000/play/a017
 #EXTINF:-1 tvg-country="RU" tvg-name="Звезда HD" tvg-logo="https://ngrch.github.io/iptv/logos/zvezda.png" group-title="Russische Sender",Звезда HD
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Звезда HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/zvezda.png" group-title="Russische Sender",Звезда HD (2)
@@ -28,36 +24,18 @@ https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_2/variant.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="ТВ Центр HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/tv_tsentr.png" group-title="Russische Sender",ТВ Центр HD (2)
 https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-country="RU" tvg-name="Матч ТВ HD" tvg-logo="https://i.imgur.com/kFdooR4.png" group-title="Russische Sender",Матч ТВ HD
-https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=_EYIio_EVmyOfIdfC6vcbw&e=2096068888&scheme=https
 #EXTINF:-1 tvg-country="RU" tvg-name="Матч ТВ HD (2)" tvg-logo="https://i.imgur.com/kFdooR4.png" group-title="Russische Sender",Матч ТВ HD (2)
 http://45.132.87.69:8080/match/index.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-name="Пятница HD" tvg-logo="https://ngrch.github.io/iptv/logos/pyatnica.png" group-title="Russische Sender",Пятница HD
-https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=4FBkfkPe5_p8JjlqGEHuYw&e=2096068842&scheme=https
 #EXTINF:-1 tvg-country="RU" tvg-name="Пятница HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/pyatnica.png" group-title="Russische Sender",Пятница HD (2)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="ТВ-3 HD" tvg-logo="https://app.playlistbox.com/icon/LqEygb36eAPXvx4D5exw1B4J20a7VGdn.png" group-title="Russische Sender",ТВ-3 HD
 https://bl.rutube.ru/livestream/ff99b4d6cc81635fdcd094af044d8d96/index.m3u8?s=gD49APNHxfhSogOdsWUC8Q&e=2066519755&scheme=https
-#EXTINF:-1 tvg-country="RU" tvg-name="ТВ-3 HD (2)" tvg-logo="https://app.playlistbox.com/icon/LqEygb36eAPXvx4D5exw1B4J20a7VGdn.png" group-title="Russische Sender",ТВ-3 HD (2)
-http://arbiter.bolshoe.tv/?path=streaming/tv3/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA4OjQ1OjE2IFBNJmhhc2hfdmFsdWU9N3pVbG52UGlsc1BnWERGeFliQko5UT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
-#EXTINF:-1 tvg-country="RU" tvg-name="Муз-ТВ HD" tvg-logo="https://ngrch.github.io/iptv/logos/muz_tv.png" group-title="Russische Sender",Муз-ТВ HD
-https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=mFz2rTcVHo-5qaDf_kyYjA&e=2096068882&scheme=https
 #EXTINF:-1 tvg-country="RU" tvg-name="Муз-ТВ HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/muz_tv.png" group-title="Russische Sender",Муз-ТВ HD (2)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_2/variant.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Мир HD" tvg-logo="https://ngrch.github.io/iptv/logos/mir.png" group-title="Russische Sender",Мир HD
 https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Мир HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/mir.png" group-title="Russische Sender",Мир HD (2)
 http://dmitry-tv.ddns.net/hls/T2/CH_MIRHD.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-name="Ю HD" tvg-logo="https://ngrch.github.io/iptv/logos/you.png" group-title="Russische Sender",Ю HD
-https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
-#EXTINF:-1 tvg-country="RU" tvg-name="Ю HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/you.png" group-title="Russische Sender",Ю HD (2)
-https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?s=x45t0M4xuuiCNqRQBW70Jg&e=2069285051&scheme=https
-#EXTINF:-1 tvg-country="RU" tvg-name="ОТР HD" tvg-logo="https://ngrch.github.io/iptv/logos/otr.png" group-title="Russische Sender",ОТР HD
-https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=myCiPZ9tgMw3BA2thLhQhA&e=2069285071&scheme=https
-#EXTINF:-1 tvg-country="RU" tvg-name="ОТР HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/otr.png" group-title="Russische Sender",ОТР HD (2)
-https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=F6TtSrFg_3avfJb9WpkbiQ&e=2096068875&scheme=https
-#EXTINF:-1 tvg-country="RU" tvg-name="2x2 HD" tvg-logo="https://ngrch.github.io/iptv/logos/2x2.png" group-title="Russische Sender",2x2 HD
-https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
 #EXTINF:-1 tvg-country="RU" tvg-name="2x2 HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/2x2.png" group-title="Russische Sender",2x2 HD (2)
 http://185.23.80.23:8080/2x2/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Суббота! HD" tvg-logo="https://raw.githubusercontent.com/gnomba/iptv/main/img/2288.png" group-title="Russische Sender",Суббота! HD
@@ -140,32 +118,22 @@ http://s2.00x00.es/10142/index.m3u8?token=0C0BB8C458E3
 http://s2.00x00.es/10141/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-country="RU" tvg-name="Феникс плюс Кино HD" group-title="Russische Filme",Феникс плюс Кино HD
 http://s2.00x00.es/10111/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-country="RU" tvg-name="Феникс плюс Кино HD (2)" group-title="Russische Filme",Феникс плюс Кино HD (2)
-http://arbiter.bolshoe.tv/?path=streaming/fenixkino/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA4OjQ1OjE2IFBNJmhhc2hfdmFsdWU9N3pVbG52UGlsc1BnWERGeFliQko5UT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 tvg-country="RU" tvg-name="Классика кино HD" tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png" group-title="Russische Filme",Классика кино HD
 https://stitch.teletarget.ru/peerstv/movieclassic/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Классика кино HD (2)" tvg-logo="https://i.ibb.co/BS4m2tT/WEWEWEWE.png" group-title="Russische Filme",Классика кино HD (2)
 https://serv25.vintera.tv/dai/k_kino_dai_scte-35/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Домашний HD" tvg-logo="https://ngrch.github.io/iptv/logos/domashniy.png" group-title="Russische Sender",Домашний HD
 http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-name="Домашний HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/domashniy.png" group-title="Russische Sender",Домашний HD (2)
-http://91.205.196.7:8000/play/a01b
 #EXTINF:-1 tvg-country="RU" tvg-name="СТС HD" tvg-logo="https://i.imgur.com/ilUzAeb.png" group-title="Russische Sender",СТС HD
 http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-name="СТС HD (2)" tvg-logo="https://i.imgur.com/ilUzAeb.png" group-title="Russische Sender",СТС HD (2)
-http://91.205.196.7:8000/play/a019
 #EXTINF:-1 tvg-country="RU" tvg-name="Gags Network" tvg-logo="https://i.imgur.com/HjVEVMJ.png" group-title="Russische Sender",Gags Network
 https://streams2.sofast.tv/ptnr-yupptv/title-JUST_FOR_LAUGHS_GAGS_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2790d143-5874-4146-bf91-9063c52b2f15/manifest.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Gags Network (2)" tvg-logo="https://i.imgur.com/HjVEVMJ.png" group-title="Russische Sender",Gags Network (2)
 https://streams2.sofast.tv/sofastplayout/4c727f82-d2ec-4a07-870c-49a6f22ee6f9_0_HLS/master.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="РЕН ТВ" tvg-logo="https://ngrch.github.io/iptv/logos/ren_tv.png" group-title="Russische Sender",РЕН ТВ
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_2/variant.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-name="РЕН ТВ (2)" tvg-logo="https://ngrch.github.io/iptv/logos/ren_tv.png" group-title="Russische Sender",РЕН ТВ (2)
-http://91.205.196.7:8000/play/a016
 #EXTINF:-1 tvg-country="RU" tvg-name="Пятый канал" tvg-logo="https://i.imgur.com/KPXMa3U.png" group-title="Russische Sender",Пятый канал
 https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_4/variant.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-name="Пятый канал (2)" tvg-logo="https://i.imgur.com/KPXMa3U.png" group-title="Russische Sender",Пятый канал (2)
-https://ext.cdn.nashnet.tv/228.0.4.26/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Россия К HD" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_k.png" group-title="Russische Sender",Россия К HD
 https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Россия К HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_k.png" group-title="Russische Sender",Россия К HD (2)
@@ -184,22 +152,14 @@ https://f78lz4fal0.a.trbcdn.net/cdnvideo/rbctvhd_1080p/index.m3u8?e=cdnvideo&t=z
 https://online-video.rbc.ru/spb/rbctv_spb.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Известия HD" tvg-logo="https://i.imgur.com/r5HzA6J.png" group-title="Russische Sender",Известия HD
 https://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-name="Известия HD (2)" tvg-logo="https://i.imgur.com/r5HzA6J.png" group-title="Russische Sender",Известия HD (2)
-http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Матч! Футбол 3 HD" tvg-logo="https://i.imgur.com/P2ReH1u.png" group-title="Russische Sender",Матч! Футбол 3 HD
 http://176.100.46.245:90/matchfootball3/index.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-name="Матч! Премьер" tvg-logo="https://i.imgur.com/GQPyHYK.png" group-title="Russische Sender",Матч! Премьер
-http://95.181.17.26/dvr01/hd1/NashFutHD/chunks.m3u8?&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA4OjQ1OjE2IFBNJmhhc2hfdmFsdWU9N3pVbG52UGlsc1BnWERGeFliQko5UT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
-#EXTINF:-1 tvg-country="RU" tvg-name="Матч! Премьер (2)" tvg-logo="https://i.imgur.com/GQPyHYK.png" group-title="Russische Sender",Матч! Премьер (2)
-http://91.205.196.7:8000/play/a03l
 #EXTINF:-1 tvg-country="RU" tvg-name="viju+ Sport HD" tvg-logo="https://i.imgur.com/fXESG0l.png" group-title="Russische Sender",viju+ Sport HD
 https://stream3.cinerama.uz/1229/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Eurosport 1 HD" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Russische Sender",Eurosport 1 HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Eurosport 1 HD (2)" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Russische Sender",Eurosport 1 HD (2)
 https://s7.iptv-24.net/1439/playlist.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-name="RU.TV HD" tvg-logo="https://i.imgur.com/Z7HUU7V.png" group-title="Russische Sender",RU.TV HD
-https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=EPcLjNtItVEffv373DtetA&e=2097454040&scheme=https
 #EXTINF:-1 tvg-country="RU" tvg-name="RU.TV HD (2)" tvg-logo="https://i.imgur.com/Z7HUU7V.png" group-title="Russische Sender",RU.TV HD (2)
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
 #EXTINF:-1 tvg-country="RU" tvg-name="RT Doc HD" tvg-logo="https://i.imgur.com/aeu5zIC.png" group-title="Russische Sender",RT Doc HD
@@ -292,8 +252,6 @@ https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
 http://88.212.15.50/live/test_rtl_ger_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="SAT.1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Neues_Sat._1_Logo_transparent.png/960px-Neues_Sat._1_Logo_transparent.png" group-title="Deutsche Sender",SAT.1 HD
 https://dash2.antik.sk/live/test_sat_eins_tizen/playlist.m3u8
-#EXTINF:-1 tvg-name="SAT.1 HD (2)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Neues_Sat._1_Logo_transparent.png/960px-Neues_Sat._1_Logo_transparent.png" group-title="Deutsche Sender",SAT.1 HD (2)
-http://88.212.7.11/live/test_sat_eins_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="ProSieben HD" tvg-logo="https://i.imgur.com/zZOk3nh.png" group-title="Deutsche Sender",ProSieben HD
 https://dash2.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="ProSieben HD (2)" tvg-logo="https://i.imgur.com/zZOk3nh.png" group-title="Deutsche Sender",ProSieben HD (2)
@@ -468,8 +426,6 @@ http://58bd5b7a98e04.streamlock.net/medienasa-live/kulturmd_high/playlist.m3u8
 https://vmtv.iptv-playoutcenter.de/vmtv/vmtv1/playlist.m3u8
 #EXTINF:-1 tvg-name="Volksmusik TV HD (2)" tvg-logo="https://i.imgur.com/EsWuCJ3.png" group-title="Deutsche Musik",Volksmusik TV HD (2)
 http://vmtv.iptv-playoutcenter.de/vmtv/vmtv1/playlist.m3u8
-#EXTINF:-1 tvg-name="Folx Music Television HD" tvg-logo="https://i.imgur.com/ze04puX.png" group-title="Deutsche Musik",Folx Music Television HD
-https://folxapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-name="Deutsches Musik Fernsehen HD" tvg-logo="https://i.imgur.com/sJaBU7X.jpeg" group-title="Deutsche Musik",Deutsches Musik Fernsehen HD
 https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
 #EXTINF:-1 tvg-name="Deutsches Musik Fernsehen HD (2)" tvg-logo="https://i.imgur.com/sJaBU7X.jpeg" group-title="Deutsche Musik",Deutsches Musik Fernsehen HD (2)
@@ -552,8 +508,6 @@ http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
 http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="Eurosport Czechia 4K (2)" tvg-logo="https://i.imgur.com/0o3zjC7.png" group-title="4K",Eurosport Czechia 4K (2)
 http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
-#EXTINF:-1 tvg-name="Fireplace 4K" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD44000025L_20260422T013535SQUARE.png" group-title="4K",Fireplace 4K
-https://river-4-421.rtbcdn.ru/hls-vod/2hZrDlbFUpIV9EHgKdig3g/1798058908/1899/0x5000c500e511570c/8311ad94048f47808d4e72cc32aa7238.mp4.m3u8?i=3840x2160_6480&streams=v1a1
 #EXTINF:-1 tvg-name="Fireplace 4K (2)" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD44000025L_20260422T013535SQUARE.png" group-title="4K",Fireplace 4K (2)
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R05_KAMINTV/variant.m3u8
 #EXTINF:-1 tvg-name="Hebei TV 4K" tvg-logo="https://i.imgur.com/Z5Ppzbi.png" group-title="4K",Hebei TV 4K
@@ -652,3 +606,29 @@ https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
 https://bl.rutube.ru/livestream/ee6a3d5ba98066c2aaace3c428a3170c/index.m3u8?s=mJNCklMh4JjmmopiQZzmTw&e=2097453996&scheme=https
 #EXTINF:-1 tvg-country="IT" tvg-name="Pluto TV Notti di Passione" tvg-logo="https://i.imgur.com/MpQtdTb.png" group-title="Erotik",Pluto TV Notti di Passione
 https://jmp2.uk/plu-6911c9704316999535eb21cf.m3u8
+#EXTINF:-1 group-title="Russische Filme",.red HD (1080p)
+http://178.134.1.158:8081/red/index.m3u8
+#EXTINF:-1 group-title="Russische Filme",Bollywood HD (1080p)
+http://185.121.1.163:8083/Bollywood/index.m3u8
+#EXTINF:-1 group-title="Russische Filme",5 minut tishiny (1080p)
+https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
+#EXTINF:-1 group-title="Russische Filme",Balabol (1080p)
+https://cdn-dvr.ntv.ru/Balabol/index.m3u8
+#EXTINF:-1 group-title="Russische Sender",360° (1080p)
+https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
+#EXTINF:-1 group-title="Russische Sender",360° News (1080p)
+https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
+#EXTINF:-1 group-title="Russische Sender",AIST TV (1080p)
+http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Russische Sender",Arkhyz 24 (1080p)
+https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
+#EXTINF:-1 group-title="Russische Sender",Arktika 24 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8
+#EXTINF:-1 group-title="Russische Sender",Bashkortostan 24 (1080p)
+https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8
+#EXTINF:-1 group-title="Russische Sender",Belgorod 24 (1080p)
+https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
+#EXTINF:-1 group-title="Russische Sender",Channel 12 (1080p)
+https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
+#EXTINF:-1 group-title="Russische Sender",Carousel (1080p)
+https://stream.russian-tv.com/stream?channel=karusel
