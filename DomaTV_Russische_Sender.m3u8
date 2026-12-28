@@ -169,7 +169,7 @@ https://ext.cdn.nashnet.tv/228.0.4.26/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Россия К HD" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_k.png" group-title="Russische Sender",Россия К HD
 https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Россия К HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_k.png" group-title="Russische Sender",Россия К HD (2)
-http://91.205.196.7:8000/play/a01j
+https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Карусель" tvg-logo="https://ngrch.github.io/iptv/logos/karusel.png" group-title="Russische Sender",Карусель
 https://stream3.cinerama.uz/1034/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Карусель (2)" tvg-logo="https://ngrch.github.io/iptv/logos/karusel.png" group-title="Russische Sender",Карусель (2)
@@ -197,7 +197,7 @@ https://stream3.cinerama.uz/1229/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Eurosport 1 HD" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Russische Sender",Eurosport 1 HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Eurosport 1 HD (2)" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Russische Sender",Eurosport 1 HD (2)
-http://91.205.196.7:8000/play/a02v
+https://s7.iptv-24.net/1439/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="RU.TV HD" tvg-logo="https://i.imgur.com/Z7HUU7V.png" group-title="Russische Sender",RU.TV HD
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=EPcLjNtItVEffv373DtetA&e=2097454040&scheme=https
 #EXTINF:-1 tvg-country="RU" tvg-name="RU.TV HD (2)" tvg-logo="https://i.imgur.com/Z7HUU7V.png" group-title="Russische Sender",RU.TV HD (2)
@@ -593,7 +593,7 @@ http://s2.00x00.es/10126/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-country="RU" tvg-name="Dorama HD" tvg-logo="https://i.imgur.com/gaket4B.png" group-title="Russische Filme",Dorama HD
 https://stream3.cinerama.uz/1273/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Dorama HD (2)" tvg-logo="https://i.imgur.com/gaket4B.png" group-title="Russische Filme",Dorama HD (2)
-http://95.181.17.26/dvr01/hd1/dorama/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA4OjQ1OjE2IFBNJmhhc2hfdmFsdWU9N3pVbG52UGlsc1BnWERGeFliQko5UT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-country="RU" tvg-name="Star Family HD" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="Russische Filme",Star Family HD
 https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="viju TV1000 action HD" tvg-logo="https://ngrch.github.io/iptv/logos/viju_action.png" group-title="Russische Filme",viju TV1000 action HD
