@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-27T19:29:25Z",
-  "total": 326,
-  "ok": 281,
-  "failed": 45,
+  "checked_at": "2026-12-29T00:07:06Z",
+  "total": 227,
+  "ok": 207,
+  "failed": 20,
   "entries": [
     {
       "name": "Россия 1 HD",
@@ -11,7 +11,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:28:59Z"
+      "checked_at": "2026-12-29T00:06:55Z"
     },
     {
       "name": "Россия 1 HD (2)",
@@ -20,25 +20,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:28:59Z"
-    },
-    {
-      "name": "Первый канал HD",
-      "group": "Russische Sender",
-      "logo": "https://raw.githubusercontent.com/gnomba/iptv/main/img/pervy.png",
-      "ok": false,
-      "http": null,
-      "error": "Zeitüberschreitung",
-      "checked_at": "2026-12-27T19:29:08Z"
-    },
-    {
-      "name": "Первый канал HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://raw.githubusercontent.com/gnomba/iptv/main/img/pervy.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:05Z"
+      "checked_at": "2026-12-29T00:06:55Z"
     },
     {
       "name": "НТВ HD",
@@ -47,52 +29,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:01Z"
-    },
-    {
-      "name": "НТВ HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/ntv.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:00Z"
-    },
-    {
-      "name": "Россия 24 HD",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/rossiya_24.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:28:59Z"
-    },
-    {
-      "name": "Россия 24 HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/rossiya_24.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:28:59Z"
-    },
-    {
-      "name": "ТНТ HD",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/tnt.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:01Z"
-    },
-    {
-      "name": "ТНТ HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/tnt.png",
-      "ok": false,
-      "http": null,
-      "error": "Zeitüberschreitung",
-      "checked_at": "2026-12-27T19:29:08Z"
+      "checked_at": "2026-12-29T00:06:56Z"
     },
     {
       "name": "Звезда HD",
@@ -101,7 +38,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:01Z"
+      "checked_at": "2026-12-29T00:06:56Z"
     },
     {
       "name": "Звезда HD (2)",
@@ -110,16 +47,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:01Z"
-    },
-    {
-      "name": "ТВ Центр HD",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/tv_tsentr.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:28:59Z"
+      "checked_at": "2026-12-29T00:06:56Z"
     },
     {
       "name": "ТВ Центр HD (2)",
@@ -128,79 +56,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:28:59Z"
-    },
-    {
-      "name": "Матч ТВ HD",
-      "group": "Russische Sender",
-      "logo": "https://i.imgur.com/kFdooR4.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:01Z"
-    },
-    {
-      "name": "Матч ТВ HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://i.imgur.com/kFdooR4.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:28:59Z"
-    },
-    {
-      "name": "Пятница HD",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/pyatnica.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:06Z"
-    },
-    {
-      "name": "Пятница HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/pyatnica.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:00Z"
-    },
-    {
-      "name": "ТВ-3 HD",
-      "group": "Russische Sender",
-      "logo": "https://app.playlistbox.com/icon/LqEygb36eAPXvx4D5exw1B4J20a7VGdn.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:01Z"
-    },
-    {
-      "name": "ТВ-3 HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://app.playlistbox.com/icon/LqEygb36eAPXvx4D5exw1B4J20a7VGdn.png",
-      "ok": false,
-      "http": 403,
-      "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:01Z"
-    },
-    {
-      "name": "Муз-ТВ HD",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/muz_tv.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:01Z"
-    },
-    {
-      "name": "Муз-ТВ HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/muz_tv.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:00Z"
+      "checked_at": "2026-12-29T00:06:55Z"
     },
     {
       "name": "Мир HD",
@@ -209,61 +65,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:00Z"
-    },
-    {
-      "name": "Мир HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/mir.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:01Z"
-    },
-    {
-      "name": "Ю HD",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/you.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:02Z"
-    },
-    {
-      "name": "Ю HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/you.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:02Z"
-    },
-    {
-      "name": "ОТР HD",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/otr.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:02Z"
-    },
-    {
-      "name": "ОТР HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/otr.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:02Z"
-    },
-    {
-      "name": "2x2 HD",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/2x2.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:03Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "2x2 HD (2)",
@@ -272,16 +74,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:01Z"
-    },
-    {
-      "name": "Суббота! HD",
-      "group": "Russische Sender",
-      "logo": "https://raw.githubusercontent.com/gnomba/iptv/main/img/2288.png",
-      "ok": false,
-      "http": 503,
-      "error": "HTTP 503",
-      "checked_at": "2026-12-27T19:29:02Z"
+      "checked_at": "2026-12-29T00:06:55Z"
     },
     {
       "name": "Суббота! HD (2)",
@@ -290,7 +83,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:03Z"
+      "checked_at": "2026-12-29T00:06:56Z"
     },
     {
       "name": "ТНТ4 HD",
@@ -299,7 +92,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:03Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "ТНТ4 HD (2)",
@@ -308,16 +101,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:08Z"
-    },
-    {
-      "name": "Кинопремьера HD",
-      "group": "Russische Filme",
-      "logo": "https://ngrch.github.io/iptv/logos/kinopremiera.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:02Z"
+      "checked_at": "2026-12-29T00:06:56Z"
     },
     {
       "name": "Кинопремьера HD (2)",
@@ -326,61 +110,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:03Z"
-    },
-    {
-      "name": "Кино ТВ HD",
-      "group": "Russische Filme",
-      "logo": "https://raw.githubusercontent.com/gnomba/iptv/main/img/1037.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:02Z"
-    },
-    {
-      "name": "Кино ТВ HD (2)",
-      "group": "Russische Filme",
-      "logo": "https://raw.githubusercontent.com/gnomba/iptv/main/img/1037.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:04Z"
-    },
-    {
-      "name": "Дом кино Премиум HD",
-      "group": "Russische Filme",
-      "logo": "https://ngrch.github.io/iptv/logos/dom_premium.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:03Z"
-    },
-    {
-      "name": "Кинохит HD",
-      "group": "Russische Filme",
-      "logo": "https://ngrch.github.io/iptv/logos/kinohit.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:03Z"
-    },
-    {
-      "name": "Кинохит HD (2)",
-      "group": "Russische Filme",
-      "logo": "https://ngrch.github.io/iptv/logos/kinohit.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:03Z"
-    },
-    {
-      "name": "Киносемья HD",
-      "group": "Russische Filme",
-      "logo": "https://cdn.red-media.ru/wp-content/uploads/2019/12/kinosemja(1).png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:03Z"
+      "checked_at": "2026-12-29T00:06:55Z"
     },
     {
       "name": "Киносемья HD (2)",
@@ -389,70 +119,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:03Z"
-    },
-    {
-      "name": "Киномикс HD",
-      "group": "Russische Filme",
-      "logo": "https://cdn.red-media.ru/wp-content/uploads/2019/12/kinomiks(1).png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:03Z"
-    },
-    {
-      "name": "Киномикс HD (2)",
-      "group": "Russische Filme",
-      "logo": "https://cdn.red-media.ru/wp-content/uploads/2019/12/kinomiks(1).png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:03Z"
-    },
-    {
-      "name": "Кинокомедия HD",
-      "group": "Russische Filme",
-      "logo": "https://ngrch.github.io/iptv/logos/kinokomedia.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:04Z"
-    },
-    {
-      "name": "Кинокомедия HD (2)",
-      "group": "Russische Filme",
-      "logo": "https://ngrch.github.io/iptv/logos/kinokomedia.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:05Z"
-    },
-    {
-      "name": "Киносвидание HD",
-      "group": "Russische Filme",
-      "logo": "https://cdn.red-media.ru/wp-content/uploads/2019/12/kinosvidanie(1).png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:05Z"
-    },
-    {
-      "name": "Киносвидание HD (2)",
-      "group": "Russische Filme",
-      "logo": "https://cdn.red-media.ru/wp-content/uploads/2019/12/kinosvidanie(1).png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:04Z"
-    },
-    {
-      "name": "Мосфильм. Золотая коллекция HD",
-      "group": "Russische Filme",
-      "logo": "https://ngrch.github.io/iptv/logos/mosfilm.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:04Z"
+      "checked_at": "2026-12-29T00:06:55Z"
     },
     {
       "name": "Мосфильм. Золотая коллекция HD (2)",
@@ -461,34 +128,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:04Z"
-    },
-    {
-      "name": "Киноужас HD",
-      "group": "Russische Filme",
-      "logo": "https://raw.githubusercontent.com/gnomba/iptv/main/img/2493.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:04Z"
-    },
-    {
-      "name": "Киноужас HD (2)",
-      "group": "Russische Filme",
-      "logo": "https://raw.githubusercontent.com/gnomba/iptv/main/img/2493.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:04Z"
-    },
-    {
-      "name": "Наше новое кино HD",
-      "group": "Russische Filme",
-      "logo": "https://raw.githubusercontent.com/gnomba/iptv/main/img/485.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:04Z"
+      "checked_at": "2026-12-29T00:06:55Z"
     },
     {
       "name": "Наше новое кино HD (2)",
@@ -497,16 +137,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:04Z"
-    },
-    {
-      "name": "viju TV1000 русское HD",
-      "group": "Russische Filme",
-      "logo": "https://ngrch.github.io/iptv/logos/viju_russkoe.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:04Z"
+      "checked_at": "2026-12-29T00:06:55Z"
     },
     {
       "name": "viju TV1000 русское HD (2)",
@@ -515,43 +146,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:06Z"
-    },
-    {
-      "name": "Кино 1 HD",
-      "group": "Russische Filme",
-      "logo": "",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:05Z"
-    },
-    {
-      "name": "Кино 1 HD (2)",
-      "group": "Russische Filme",
-      "logo": "",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:05Z"
-    },
-    {
-      "name": "viju TV1000 HD",
-      "group": "Russische Filme",
-      "logo": "https://ngrch.github.io/iptv/logos/viju_tv1000.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:05Z"
-    },
-    {
-      "name": "viju TV1000 HD (2)",
-      "group": "Russische Filme",
-      "logo": "https://ngrch.github.io/iptv/logos/viju_tv1000.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:05Z"
+      "checked_at": "2026-12-29T00:06:56Z"
     },
     {
       "name": "viju+ Premiere HD",
@@ -560,16 +155,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:06Z"
-    },
-    {
-      "name": "viju+ Premiere HD (2)",
-      "group": "Russische Filme",
-      "logo": "https://i.imgur.com/klRvhR5.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:05Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "Кинопоказ HD",
@@ -578,16 +164,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:07Z"
-    },
-    {
-      "name": "Кинопоказ HD (2)",
-      "group": "Russische Filme",
-      "logo": "https://raw.githubusercontent.com/gnomba/iptv/main/img/2834.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:05Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "Мужское кино HD",
@@ -596,52 +173,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:07Z"
-    },
-    {
-      "name": "Мужское кино HD (2)",
-      "group": "Russische Filme",
-      "logo": "https://ngrch.github.io/iptv/logos/muzhskoe.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:05Z"
-    },
-    {
-      "name": "Киносерия HD",
-      "group": "Russische Filme",
-      "logo": "https://ngrch.github.io/iptv/logos/kinoseria.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:06Z"
-    },
-    {
-      "name": "Киносерия HD (2)",
-      "group": "Russische Filme",
-      "logo": "https://ngrch.github.io/iptv/logos/kinoseria.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:06Z"
-    },
-    {
-      "name": "Феникс плюс Кино HD",
-      "group": "Russische Filme",
-      "logo": "",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:06Z"
-    },
-    {
-      "name": "Феникс плюс Кино HD (2)",
-      "group": "Russische Filme",
-      "logo": "",
-      "ok": false,
-      "http": 403,
-      "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:07Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "Классика кино HD",
@@ -650,7 +182,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:06Z"
+      "checked_at": "2026-12-29T00:06:56Z"
     },
     {
       "name": "Классика кино HD (2)",
@@ -659,43 +191,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:07Z"
-    },
-    {
-      "name": "Домашний HD",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/domashniy.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:06Z"
-    },
-    {
-      "name": "Домашний HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/domashniy.png",
-      "ok": false,
-      "http": null,
-      "error": "Zeitüberschreitung",
-      "checked_at": "2026-12-27T19:29:15Z"
-    },
-    {
-      "name": "СТС HD",
-      "group": "Russische Sender",
-      "logo": "https://i.imgur.com/ilUzAeb.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
-    },
-    {
-      "name": "СТС HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://i.imgur.com/ilUzAeb.png",
-      "ok": false,
-      "http": null,
-      "error": "Zeitüberschreitung",
-      "checked_at": "2026-12-27T19:29:16Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "Gags Network",
@@ -704,7 +200,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:11Z"
+      "checked_at": "2026-12-29T00:06:55Z"
     },
     {
       "name": "Gags Network (2)",
@@ -713,43 +209,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:09Z"
-    },
-    {
-      "name": "РЕН ТВ",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/ren_tv.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:07Z"
-    },
-    {
-      "name": "РЕН ТВ (2)",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/ren_tv.png",
-      "ok": false,
-      "http": null,
-      "error": "Zeitüberschreitung",
-      "checked_at": "2026-12-27T19:29:16Z"
-    },
-    {
-      "name": "Пятый канал",
-      "group": "Russische Sender",
-      "logo": "https://i.imgur.com/KPXMa3U.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:07Z"
-    },
-    {
-      "name": "Пятый канал (2)",
-      "group": "Russische Sender",
-      "logo": "https://i.imgur.com/KPXMa3U.png",
-      "ok": false,
-      "http": 404,
-      "error": "HTTP 404",
-      "checked_at": "2026-12-27T19:29:07Z"
+      "checked_at": "2026-12-29T00:06:56Z"
     },
     {
       "name": "Россия К HD",
@@ -758,16 +218,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:07Z"
-    },
-    {
-      "name": "Россия К HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/rossiya_k.png",
-      "ok": false,
-      "http": null,
-      "error": "Zeitüberschreitung",
-      "checked_at": "2026-12-27T19:29:17Z"
+      "checked_at": "2026-12-29T00:06:56Z"
     },
     {
       "name": "Карусель",
@@ -776,16 +227,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:10Z"
-    },
-    {
-      "name": "Карусель (2)",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/karusel.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:08Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "Мир 24 HD",
@@ -794,7 +236,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:10Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "Мир 24 HD (2)",
@@ -803,7 +245,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:08Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "РБК HD",
@@ -812,7 +254,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:08Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "РБК HD (2)",
@@ -821,25 +263,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:10Z"
-    },
-    {
-      "name": "Известия HD",
-      "group": "Russische Sender",
-      "logo": "https://i.imgur.com/r5HzA6J.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:08Z"
-    },
-    {
-      "name": "Известия HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://i.imgur.com/r5HzA6J.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:08Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "Матч! Футбол 3 HD",
@@ -848,25 +272,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:09Z"
-    },
-    {
-      "name": "Матч! Премьер",
-      "group": "Russische Sender",
-      "logo": "https://i.imgur.com/GQPyHYK.png",
-      "ok": false,
-      "http": 403,
-      "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:09Z"
-    },
-    {
-      "name": "Матч! Премьер (2)",
-      "group": "Russische Sender",
-      "logo": "https://i.imgur.com/GQPyHYK.png",
-      "ok": false,
-      "http": null,
-      "error": "Zeitüberschreitung",
-      "checked_at": "2026-12-27T19:29:18Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "viju+ Sport HD",
@@ -875,43 +281,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:11Z"
-    },
-    {
-      "name": "Eurosport 1 HD",
-      "group": "Russische Sender",
-      "logo": "https://i.imgur.com/olQJgm7.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:09Z"
-    },
-    {
-      "name": "Eurosport 1 HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://i.imgur.com/olQJgm7.png",
-      "ok": false,
-      "http": null,
-      "error": "Zeitüberschreitung",
-      "checked_at": "2026-12-27T19:29:18Z"
-    },
-    {
-      "name": "RU.TV HD",
-      "group": "Russische Sender",
-      "logo": "https://i.imgur.com/Z7HUU7V.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:10Z"
-    },
-    {
-      "name": "RU.TV HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://i.imgur.com/Z7HUU7V.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:10Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "RT Doc HD",
@@ -920,7 +290,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:11Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "RT Doc HD (2)",
@@ -929,7 +299,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:11Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "360 HD",
@@ -938,16 +308,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:10Z"
-    },
-    {
-      "name": "360 HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://i.imgur.com/VTJqdoX.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:12Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "360 Новости HD",
@@ -956,34 +317,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:11Z"
-    },
-    {
-      "name": "360 Новости HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://i.imgur.com/YXDeX8q.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:11Z"
-    },
-    {
-      "name": "История HD",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/istoriya.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:12Z"
-    },
-    {
-      "name": "История HD (2)",
-      "group": "Russische Sender",
-      "logo": "https://ngrch.github.io/iptv/logos/istoriya.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:12Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "Euronews HD",
@@ -992,7 +326,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:11Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "Euronews HD (2)",
@@ -1001,52 +335,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:11Z"
-    },
-    {
-      "name": "Comedy Central Pluto TV",
-      "group": "Comedy",
-      "logo": "https://images.pluto.tv/channels/5d4947590ba40f75dc29c26b/colorLogoPNG_1789028182543.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:12Z"
-    },
-    {
-      "name": "Comedy Central Pluto TV (2)",
-      "group": "Comedy",
-      "logo": "https://images.pluto.tv/channels/5d4947590ba40f75dc29c26b/colorLogoPNG_1789028182543.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:11Z"
-    },
-    {
-      "name": "Pluto TV Deutsche Comedy",
-      "group": "Comedy",
-      "logo": "https://images.pluto.tv/channels/6672f49f61a39900089db68e/colorLogoPNG_1748857141516.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:11Z"
-    },
-    {
-      "name": "Pluto TV Deutsche Comedy (2)",
-      "group": "Comedy",
-      "logo": "https://images.pluto.tv/channels/6672f49f61a39900089db68e/colorLogoPNG_1748857141516.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:12Z"
-    },
-    {
-      "name": "Pluto TV Stand-up Comedy",
-      "group": "Comedy",
-      "logo": "https://images.pluto.tv/channels/663e09b341af640008c1b68c/colorLogoPNG.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:12Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "LOL Just For Laughs",
@@ -1055,52 +344,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:11Z"
-    },
-    {
-      "name": "LOL Just For Laughs (2)",
-      "group": "Comedy",
-      "logo": "https://images.pluto.tv/channels/65d7211d0d45610008ffcf92/colorLogoPNG.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:12Z"
-    },
-    {
-      "name": "South Park",
-      "group": "Comedy",
-      "logo": "https://images.pluto.tv/channels/60c716084d842c00085f6e64/colorLogoPNG_1748434979824.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:12Z"
-    },
-    {
-      "name": "South Park (2)",
-      "group": "Comedy",
-      "logo": "https://images.pluto.tv/channels/60c716084d842c00085f6e64/colorLogoPNG_1748434979824.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:12Z"
-    },
-    {
-      "name": "MTV Ridiculousness",
-      "group": "Comedy",
-      "logo": "https://images.pluto.tv/channels/5f9847fd513250000728a9a5/colorLogoPNG.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
-    },
-    {
-      "name": "MTV Ridiculousness (2)",
-      "group": "Comedy",
-      "logo": "https://images.pluto.tv/channels/5f9847fd513250000728a9a5/colorLogoPNG.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "Comedy Dynamics",
@@ -1109,7 +353,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:12Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "Dry Bar Comedy",
@@ -1118,7 +362,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "Dry Bar Comedy (2)",
@@ -1127,7 +371,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:12Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "SNL Vault",
@@ -1136,7 +380,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:12Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "SNL Vault (2)",
@@ -1145,7 +389,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:12Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "Смотрим 100% Праздник",
@@ -1154,7 +398,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "Смотрим 100% Праздник (2)",
@@ -1163,7 +407,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "Твое ТВ Юмор",
@@ -1172,7 +416,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "100% Классика HD",
@@ -1181,7 +425,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "100% Классика HD (2)",
@@ -1190,7 +434,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "Music Box Classic HD",
@@ -1199,7 +443,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "Music Box Classic HD (2)",
@@ -1208,7 +452,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:57Z"
     },
     {
       "name": "МузСоюз HD",
@@ -1217,7 +461,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "МузСоюз HD (2)",
@@ -1226,7 +470,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "Bridge Deluxe HD",
@@ -1235,7 +479,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "Stingray Classica HD",
@@ -1244,25 +488,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
-    },
-    {
-      "name": "Stingray Classica HD (2)",
-      "group": "Russische Musik",
-      "logo": "https://i.imgur.com/bLjmQTU.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:14Z"
-    },
-    {
-      "name": "Das Erste HD",
-      "group": "Deutsche Sender",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/daserstehd.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "Das Erste HD (2)",
@@ -1271,7 +497,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "ZDF HD",
@@ -1280,7 +506,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "ZDF HD (2)",
@@ -1289,7 +515,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "RTL",
@@ -1298,7 +524,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "RTL (2)",
@@ -1307,7 +533,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "SAT.1 HD",
@@ -1316,16 +542,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
-    },
-    {
-      "name": "SAT.1 HD (2)",
-      "group": "Deutsche Sender",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Neues_Sat._1_Logo_transparent.png/960px-Neues_Sat._1_Logo_transparent.png",
-      "ok": false,
-      "http": null,
-      "error": "Zeitüberschreitung",
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "ProSieben HD",
@@ -1334,7 +551,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "ProSieben HD (2)",
@@ -1343,7 +560,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:13Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "VOX",
@@ -1352,7 +569,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "VOX (2)",
@@ -1361,7 +578,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "kabel eins HD",
@@ -1370,7 +587,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "kabel eins HD (2)",
@@ -1379,7 +596,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "RTLZWEI",
@@ -1388,7 +605,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "RTLZWEI (2)",
@@ -1397,7 +614,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "SUPER RTL",
@@ -1406,16 +623,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:14Z"
-    },
-    {
-      "name": "SUPER RTL (2)",
-      "group": "Deutsche Sender",
-      "logo": "https://i.imgur.com/KbdK8t9.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "arte HD",
@@ -1424,7 +632,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "arte HD (2)",
@@ -1433,7 +641,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "3sat HD",
@@ -1442,7 +650,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "3sat HD (2)",
@@ -1451,7 +659,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "phoenix HD",
@@ -1460,7 +668,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "phoenix HD (2)",
@@ -1469,7 +677,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "tagesschau24 HD",
@@ -1478,7 +686,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:15Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "tagesschau24 HD (2)",
@@ -1487,7 +695,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:15Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "ZDFneo HD",
@@ -1496,7 +704,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "ZDFneo HD (2)",
@@ -1505,7 +713,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:14Z"
+      "checked_at": "2026-12-29T00:06:58Z"
     },
     {
       "name": "ZDFinfo HD",
@@ -1514,7 +722,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:15Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "ZDFinfo HD (2)",
@@ -1523,25 +731,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:14Z"
-    },
-    {
-      "name": "ONE HD",
-      "group": "Deutsche Sender",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/onehd.png",
-      "ok": false,
-      "http": 403,
-      "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:15Z"
-    },
-    {
-      "name": "ONE HD (2)",
-      "group": "Deutsche Sender",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/onehd.png",
-      "ok": false,
-      "http": 403,
-      "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:15Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "KiKA HD",
@@ -1550,7 +740,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:15Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "KiKA HD (2)",
@@ -1559,25 +749,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:15Z"
-    },
-    {
-      "name": "WDR HD",
-      "group": "Deutsche Sender",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/wdrhd.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
-    },
-    {
-      "name": "WDR HD (2)",
-      "group": "Deutsche Sender",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/wdrhd.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:15Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "NDR HD",
@@ -1586,7 +758,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "NDR HD (2)",
@@ -1595,25 +767,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
-    },
-    {
-      "name": "BR Fernsehen HD",
-      "group": "Deutsche Sender",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/brhd.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
-    },
-    {
-      "name": "BR Fernsehen HD (2)",
-      "group": "Deutsche Sender",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/brhd.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "SWR HD",
@@ -1622,43 +776,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:16Z"
-    },
-    {
-      "name": "SWR HD (2)",
-      "group": "Deutsche Sender",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/swrhd.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
-    },
-    {
-      "name": "MDR HD",
-      "group": "Deutsche Sender",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/mdrhd.png",
-      "ok": false,
-      "http": 403,
-      "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:16Z"
-    },
-    {
-      "name": "MDR HD (2)",
-      "group": "Deutsche Sender",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/mdrhd.png",
-      "ok": false,
-      "http": 403,
-      "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:16Z"
-    },
-    {
-      "name": "hr-fernsehen HD",
-      "group": "Deutsche Sender",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/hr.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:17Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "hr-fernsehen HD (2)",
@@ -1667,7 +785,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "rbb HD",
@@ -1676,16 +794,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:16Z"
-    },
-    {
-      "name": "rbb HD (2)",
-      "group": "Deutsche Sender",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rbbhd.png",
-      "ok": false,
-      "http": 403,
-      "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:16Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "n-tv",
@@ -1694,7 +803,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "n-tv (2)",
@@ -1703,16 +812,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
-    },
-    {
-      "name": "Comedy Central HD",
-      "group": "Deutsche Sender",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "Comedy Central HD (2)",
@@ -1721,16 +821,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
-    },
-    {
-      "name": "WELT HD",
-      "group": "Deutsche Sender",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/welt.png",
-      "ok": false,
-      "http": 401,
-      "error": "HTTP 401",
-      "checked_at": "2026-12-27T19:29:16Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "WELT HD (2)",
@@ -1739,7 +830,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:16Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "sixx HD",
@@ -1748,7 +839,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "sixx HD (2)",
@@ -1757,16 +848,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
-    },
-    {
-      "name": "N24 Doku HD",
-      "group": "Deutsche Sender",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/N24_Doku_Logo_2016.svg/512px-N24_Doku_Logo_2016.svg.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:17Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "N24 Doku HD (2)",
@@ -1775,7 +857,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "SAT.1 Gold",
@@ -1784,7 +866,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "SAT.1 Gold (2)",
@@ -1793,7 +875,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:16Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "ARD-alpha HD",
@@ -1802,7 +884,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:17Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "ARD-alpha HD (2)",
@@ -1811,7 +893,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:17Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "SR Fernsehen HD",
@@ -1820,7 +902,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:17Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "SR Fernsehen HD (2)",
@@ -1829,7 +911,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:17Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "Radio Bremen TV HD",
@@ -1838,7 +920,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:16Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "Radio Bremen TV HD (2)",
@@ -1847,16 +929,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:16Z"
-    },
-    {
-      "name": "Nitro",
-      "group": "Deutsche Sender",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:17Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "Nitro (2)",
@@ -1865,7 +938,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:17Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "Deutsche Welle HD",
@@ -1874,7 +947,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:17Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "Deutsche Welle HD (2)",
@@ -1883,7 +956,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:17Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "Welt der Wunder HD",
@@ -1892,7 +965,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:18Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "Welt der Wunder HD (2)",
@@ -1901,61 +974,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:17Z"
-    },
-    {
-      "name": "Pluto TV Polizeiserien HD",
-      "group": "Deutsche Serien",
-      "logo": "https://images.pluto.tv/channels/64be64445dc166000899ce75/colorLogoPNG_1753350668041.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:17Z"
-    },
-    {
-      "name": "Pluto TV Polizeiserien HD (2)",
-      "group": "Deutsche Serien",
-      "logo": "https://images.pluto.tv/channels/64be64445dc166000899ce75/colorLogoPNG_1753350668041.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:17Z"
-    },
-    {
-      "name": "Pluto TV Serien HD",
-      "group": "Deutsche Serien",
-      "logo": "https://images.pluto.tv/channels/5dc190f7bfed110009d934c3/colorLogoPNG.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:18Z"
-    },
-    {
-      "name": "Pluto TV Serien HD (2)",
-      "group": "Deutsche Serien",
-      "logo": "https://images.pluto.tv/channels/5dc190f7bfed110009d934c3/colorLogoPNG.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:18Z"
-    },
-    {
-      "name": "Pluto TV Western Serien HD",
-      "group": "Deutsche Serien",
-      "logo": "https://images.pluto.tv/channels/682453215c646751955e1204/colorLogoPNG_1758265241676.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:17Z"
-    },
-    {
-      "name": "Pluto TV Western Serien HD (2)",
-      "group": "Deutsche Serien",
-      "logo": "https://images.pluto.tv/channels/682453215c646751955e1204/colorLogoPNG_1758265241676.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:18Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "ARD-alpha HD",
@@ -1964,7 +983,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:18Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "3sat HD",
@@ -1973,7 +992,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:17Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "arte HD",
@@ -1982,25 +1001,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:17Z"
-    },
-    {
-      "name": "BR Fernsehen HD",
-      "group": "Deutsche Klassik",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/brhd.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:18Z"
-    },
-    {
-      "name": "MDR HD",
-      "group": "Deutsche Klassik",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/mdrhd.png",
-      "ok": false,
-      "http": 403,
-      "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:17Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "SWR HD",
@@ -2009,7 +1010,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:18Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "NDR HD",
@@ -2018,25 +1019,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:18Z"
-    },
-    {
-      "name": "WDR HD",
-      "group": "Deutsche Klassik",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/wdrhd.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:18Z"
-    },
-    {
-      "name": "hr-fernsehen HD",
-      "group": "Deutsche Klassik",
-      "logo": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/hr.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:18Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "rbb HD",
@@ -2045,7 +1028,7 @@
       "ok": false,
       "http": 403,
       "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:17Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "Grjngo Western HD",
@@ -2054,7 +1037,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:17Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "Grjngo Western HD (2)",
@@ -2063,7 +1046,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:17Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "Autentic History HD",
@@ -2072,7 +1055,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:18Z"
+      "checked_at": "2026-12-29T00:06:59Z"
     },
     {
       "name": "KulturMD HD",
@@ -2081,7 +1064,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:18Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "KulturMD HD (2)",
@@ -2090,7 +1073,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:18Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "Volksmusik TV HD",
@@ -2099,7 +1082,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:19Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Volksmusik TV HD (2)",
@@ -2108,16 +1091,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:19Z"
-    },
-    {
-      "name": "Folx Music Television HD",
-      "group": "Deutsche Musik",
-      "logo": "https://i.imgur.com/ze04puX.png",
-      "ok": false,
-      "http": 403,
-      "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:18Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "Deutsches Musik Fernsehen HD",
@@ -2126,7 +1100,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:19Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Deutsches Musik Fernsehen HD (2)",
@@ -2135,7 +1109,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:18Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Deluxe Music HD",
@@ -2144,7 +1118,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:19Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "Deluxe Music HD (2)",
@@ -2153,25 +1127,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:18Z"
-    },
-    {
-      "name": "Deluxe Lounge HD",
-      "group": "Deutsche Musik",
-      "logo": "https://i.imgur.com/pgCA35z.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
-    },
-    {
-      "name": "Deluxe Lounge HD (2)",
-      "group": "Deutsche Musik",
-      "logo": "https://i.imgur.com/pgCA35z.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "Stingray Classica HD",
@@ -2180,7 +1136,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:18Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "Bibel TV Musik HD",
@@ -2189,7 +1145,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Bibel TV Musik HD (2)",
@@ -2198,7 +1154,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:19Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "RADIO DISCOunt TV HD",
@@ -2207,7 +1163,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:19Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Panoramabilder HD",
@@ -2216,7 +1172,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:19Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Panoramabilder HD (2)",
@@ -2225,7 +1181,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:19Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Живая природа HD",
@@ -2234,7 +1190,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:03Z"
     },
     {
       "name": "Travel Channel HD",
@@ -2243,7 +1199,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:19Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "Love Nature HD",
@@ -2252,16 +1208,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:19Z"
-    },
-    {
-      "name": "Love Nature HD (2)",
-      "group": "Panorama HD",
-      "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "NatureTime HD",
@@ -2270,25 +1217,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:19Z"
-    },
-    {
-      "name": "NatureTime HD (2)",
-      "group": "Panorama HD",
-      "logo": "https://i.imgur.com/72JmyjM.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
-    },
-    {
-      "name": "viju Nature HD",
-      "group": "Panorama HD",
-      "logo": "https://ngrch.github.io/iptv/logos/viju_nature.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:21Z"
+      "checked_at": "2026-12-29T00:07:00Z"
     },
     {
       "name": "viju Nature HD (2)",
@@ -2297,16 +1226,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:19Z"
-    },
-    {
-      "name": "viju Explore HD",
-      "group": "Panorama HD",
-      "logo": "https://ngrch.github.io/iptv/logos/viju_explore.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:21Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "viju Explore HD (2)",
@@ -2315,7 +1235,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:19Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Animal Planet HD",
@@ -2324,7 +1244,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:22Z"
+      "checked_at": "2026-12-29T00:07:03Z"
     },
     {
       "name": "Animal Planet HD (2)",
@@ -2333,7 +1253,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:19Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "National Geographic Wild HD",
@@ -2342,7 +1262,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:22Z"
+      "checked_at": "2026-12-29T00:07:02Z"
     },
     {
       "name": "National Geographic Wild HD (2)",
@@ -2351,7 +1271,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:19Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "BBC Earth HD",
@@ -2360,7 +1280,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "BBC Earth HD (2)",
@@ -2369,7 +1289,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:19Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Outside TV HD",
@@ -2378,7 +1298,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Outside TV HD (2)",
@@ -2387,7 +1307,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Waypoint TV HD",
@@ -2396,7 +1316,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Waypoint TV HD (2)",
@@ -2405,7 +1325,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Relaxon HD",
@@ -2414,7 +1334,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Schladming-Dachstein TV HD",
@@ -2423,7 +1343,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:21Z"
+      "checked_at": "2026-12-29T00:07:02Z"
     },
     {
       "name": "Schladming-Dachstein TV HD (2)",
@@ -2432,7 +1352,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:02Z"
     },
     {
       "name": "Beach TV HD",
@@ -2441,7 +1361,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Beach TV HD (2)",
@@ -2450,7 +1370,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Bloomberg TV+ 4K",
@@ -2459,7 +1379,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Bloomberg TV+ 4K (2)",
@@ -2468,7 +1388,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Eurosport Czechia 4K",
@@ -2477,7 +1397,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Eurosport Czechia 4K (2)",
@@ -2486,25 +1406,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
-    },
-    {
-      "name": "Fireplace 4K",
-      "group": "4K",
-      "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD44000025L_20260422T013535SQUARE.png",
-      "ok": false,
-      "http": 410,
-      "error": "HTTP 410",
-      "checked_at": "2026-12-27T19:29:21Z"
-    },
-    {
-      "name": "Fireplace 4K (2)",
-      "group": "4K",
-      "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD44000025L_20260422T013535SQUARE.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:21Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Hebei TV 4K",
@@ -2513,7 +1415,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:21Z"
+      "checked_at": "2026-12-29T00:07:02Z"
     },
     {
       "name": "Hebei TV 4K (2)",
@@ -2522,7 +1424,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:21Z"
+      "checked_at": "2026-12-29T00:07:02Z"
     },
     {
       "name": "Love Nature 4K",
@@ -2531,16 +1433,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
-    },
-    {
-      "name": "Love Nature 4K (2)",
-      "group": "4K",
-      "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3400003IP_20260421T142045SQUARE.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:21Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Travelxp 4K",
@@ -2549,7 +1442,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": "Travelxp 4K (2)",
@@ -2558,25 +1451,16 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:20Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": ".black HD",
       "group": "Russische Filme",
       "logo": "https://i.imgur.com/Q4A6ci4.png",
-      "ok": false,
-      "http": 404,
-      "error": "HTTP 404",
-      "checked_at": "2026-12-27T19:29:20Z"
-    },
-    {
-      "name": ".black HD (2)",
-      "group": "Russische Filme",
-      "logo": "https://i.imgur.com/Q4A6ci4.png",
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:22Z"
+      "checked_at": "2026-12-29T00:07:01Z"
     },
     {
       "name": ".red HD",
@@ -2585,7 +1469,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:21Z"
+      "checked_at": "2026-12-29T00:07:02Z"
     },
     {
       "name": "Bollywood HD",
@@ -2594,16 +1478,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
-    },
-    {
-      "name": "Bollywood HD (2)",
-      "group": "Russische Filme",
-      "logo": "https://i.imgur.com/YLQRnXt.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:21Z"
+      "checked_at": "2026-12-29T00:07:04Z"
     },
     {
       "name": "Русский Роман",
@@ -2612,52 +1487,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:22Z"
-    },
-    {
-      "name": "Русский Роман (2)",
-      "group": "Russische Filme",
-      "logo": "https://i.imgur.com/gaket4B.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:22Z"
-    },
-    {
-      "name": "Русский Детектив",
-      "group": "Russische Filme",
-      "logo": "https://i.imgur.com/I64FeIO.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:22Z"
-    },
-    {
-      "name": "Русский Бестселлер",
-      "group": "Russische Filme",
-      "logo": "https://i.imgur.com/I64FeIO.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:22Z"
-    },
-    {
-      "name": "Родное Кино",
-      "group": "Russische Filme",
-      "logo": "https://i.imgur.com/gaket4B.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
-    },
-    {
-      "name": "Dom Kino Premium HD",
-      "group": "Russische Filme",
-      "logo": "https://i.imgur.com/nNjMyAq.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:22Z"
+      "checked_at": "2026-12-29T00:07:03Z"
     },
     {
       "name": "Dorama HD",
@@ -2666,25 +1496,16 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:04Z"
     },
     {
       "name": "Dorama HD (2)",
       "group": "Russische Filme",
       "logo": "https://i.imgur.com/gaket4B.png",
-      "ok": false,
-      "http": 403,
-      "error": "HTTP 403",
-      "checked_at": "2026-12-27T19:29:21Z"
-    },
-    {
-      "name": "Star Family HD",
-      "group": "Russische Filme",
-      "logo": "https://i.imgur.com/OuogLHx.png",
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:21Z"
+      "checked_at": "2026-12-29T00:07:02Z"
     },
     {
       "name": "viju TV1000 action HD",
@@ -2693,7 +1514,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:04Z"
     },
     {
       "name": "viju+ Comedy HD",
@@ -2702,7 +1523,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:04Z"
     },
     {
       "name": "viju+ Serial HD",
@@ -2711,7 +1532,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:04Z"
     },
     {
       "name": "КиноМеню HD",
@@ -2720,7 +1541,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:22Z"
+      "checked_at": "2026-12-29T00:07:02Z"
     },
     {
       "name": "Киносезон HD",
@@ -2729,7 +1550,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:03Z"
     },
     {
       "name": "Наше HD",
@@ -2738,7 +1559,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:24Z"
+      "checked_at": "2026-12-29T00:07:04Z"
     },
     {
       "name": "Советское кино HD",
@@ -2747,7 +1568,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:03Z"
     },
     {
       "name": "viju+ Serial HD",
@@ -2756,16 +1577,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:24Z"
-    },
-    {
-      "name": "Честный детектив HD",
-      "group": "Russische Serien",
-      "logo": "https://cdn-st3.smotrim.ru/vh/pictures/r/444/241/8.png",
-      "ok": true,
-      "http": 200,
-      "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:04Z"
     },
     {
       "name": "Честный детектив HD (2)",
@@ -2774,7 +1586,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:03Z"
     },
     {
       "name": "Россия К HD",
@@ -2783,7 +1595,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:02Z"
     },
     {
       "name": "Советское кино HD",
@@ -2792,7 +1604,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:03Z"
     },
     {
       "name": "Союзмультфильм HD",
@@ -2801,7 +1613,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:03Z"
     },
     {
       "name": "Code Fashion TV HD",
@@ -2810,7 +1622,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:24Z"
+      "checked_at": "2026-12-29T00:07:04Z"
     },
     {
       "name": "DELUXE MUSIC DANCE HD",
@@ -2819,7 +1631,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:03Z"
     },
     {
       "name": "DMF HD",
@@ -2828,7 +1640,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:24Z"
+      "checked_at": "2026-12-29T00:07:04Z"
     },
     {
       "name": "DMF HD (2)",
@@ -2837,7 +1649,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:24Z"
+      "checked_at": "2026-12-29T00:07:03Z"
     },
     {
       "name": "Music Box Sexy HD",
@@ -2846,7 +1658,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:03Z"
     },
     {
       "name": "Music Box Sexy HD (2)",
@@ -2855,7 +1667,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:03Z"
     },
     {
       "name": "Babes TV HD",
@@ -2864,7 +1676,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:03Z"
     },
     {
       "name": "Babes TV HD (2)",
@@ -2873,7 +1685,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:03Z"
     },
     {
       "name": "Playboy TV HD",
@@ -2882,7 +1694,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:24Z"
+      "checked_at": "2026-12-29T00:07:04Z"
     },
     {
       "name": "FashionTV HD",
@@ -2891,7 +1703,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:03Z"
     },
     {
       "name": "FashionTV HD (2)",
@@ -2900,7 +1712,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:25Z"
+      "checked_at": "2026-12-29T00:07:04Z"
     },
     {
       "name": "Midnight Lust Music",
@@ -2909,7 +1721,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:24Z"
+      "checked_at": "2026-12-29T00:07:04Z"
     },
     {
       "name": "FashionBox HD",
@@ -2918,7 +1730,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:03Z"
     },
     {
       "name": "World Fashion Channel HD",
@@ -2927,7 +1739,7 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:25Z"
+      "checked_at": "2026-12-29T00:07:05Z"
     },
     {
       "name": "Pluto TV Notti di Passione",
@@ -2936,7 +1748,304 @@
       "ok": true,
       "http": 200,
       "error": null,
-      "checked_at": "2026-12-27T19:29:23Z"
+      "checked_at": "2026-12-29T00:07:03Z"
+    },
+    {
+      "name": ".red HD (1080p)",
+      "group": "Russische Filme",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:04Z"
+    },
+    {
+      "name": "Bollywood HD (1080p)",
+      "group": "Russische Filme",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:04Z"
+    },
+    {
+      "name": "5 minut tishiny (1080p)",
+      "group": "Russische Filme",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:04Z"
+    },
+    {
+      "name": "360° (1080p)",
+      "group": "Russische Sender",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:05Z"
+    },
+    {
+      "name": "AIST TV (1080p)",
+      "group": "Russische Sender",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:06Z"
+    },
+    {
+      "name": "Arkhyz 24 (1080p)",
+      "group": "Russische Sender",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:06Z"
+    },
+    {
+      "name": "Belgorod 24 (1080p)",
+      "group": "Russische Sender",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:05Z"
+    },
+    {
+      "name": "Channel 12 (1080p)",
+      "group": "Russische Sender",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:06Z"
+    },
+    {
+      "name": "Anal",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:04Z"
+    },
+    {
+      "name": "Asian",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:04Z"
+    },
+    {
+      "name": "Big Ass",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:04Z"
+    },
+    {
+      "name": "Big Dick",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:04Z"
+    },
+    {
+      "name": "Big Tits",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:04Z"
+    },
+    {
+      "name": "Blonde",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:04Z"
+    },
+    {
+      "name": "Blowjob",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:04Z"
+    },
+    {
+      "name": "Brunette",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:04Z"
+    },
+    {
+      "name": "Compilation",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:04Z"
+    },
+    {
+      "name": "Cuckold",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:04Z"
+    },
+    {
+      "name": "Fetish",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:04Z"
+    },
+    {
+      "name": "Gangbang",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:04Z"
+    },
+    {
+      "name": "Gay",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:05Z"
+    },
+    {
+      "name": "Hardcore",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:04Z"
+    },
+    {
+      "name": "Interracial",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:05Z"
+    },
+    {
+      "name": "Latina",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:05Z"
+    },
+    {
+      "name": "Lesbian",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:05Z"
+    },
+    {
+      "name": "Live Cams",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:05Z"
+    },
+    {
+      "name": "MILF",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:05Z"
+    },
+    {
+      "name": "Pornstar",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:05Z"
+    },
+    {
+      "name": "POV",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:05Z"
+    },
+    {
+      "name": "Rough",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:05Z"
+    },
+    {
+      "name": "Russian",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:05Z"
+    },
+    {
+      "name": "Teen",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:05Z"
+    },
+    {
+      "name": "Threesome",
+      "group": "Erotik 18+",
+      "logo": "",
+      "ok": true,
+      "http": 200,
+      "error": null,
+      "checked_at": "2026-12-29T00:07:05Z"
     }
   ]
 }

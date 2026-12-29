@@ -1,46 +1,32 @@
 # Stream-Bericht
 
-**Datum:** 27.12.2026, 19:29 UTC
+**Datum:** 29.12.2026, 00:07 UTC
 
-**Geprüft:** 326 Sender · **OK:** 281 · **Fehler:** 45
+**Geprüft:** 227 Sender · **OK:** 207 · **Fehler:** 20
 
 ## Ergebnis nach Gruppe
 
 | Gruppe | OK | Fehler |
 | --- | ---: | ---: |
-| Russische Sender | 60 | 12 |
-| Russische Filme | 57 | 3 |
-| Comedy | 19 | 0 |
-| Russische Musik | 9 | 0 |
-| Deutsche Sender | 49 | 23 |
-| Deutsche Serien | 6 | 0 |
-| Deutsche Klassik | 10 | 5 |
-| Deutsche Musik | 12 | 1 |
-| Panorama HD | 27 | 0 |
-| 4K | 11 | 1 |
-| Russische Serien | 3 | 0 |
+| Russische Sender | 32 | 0 |
+| Russische Filme | 26 | 0 |
+| Comedy | 9 | 0 |
+| Russische Musik | 8 | 0 |
+| Deutsche Sender | 38 | 16 |
+| Deutsche Klassik | 7 | 4 |
+| Deutsche Musik | 10 | 0 |
+| Panorama HD | 23 | 0 |
+| 4K | 9 | 0 |
+| Russische Serien | 2 | 0 |
 | Russische Klassik | 3 | 0 |
 | 18+ | 6 | 0 |
 | Erotik | 9 | 0 |
+| Erotik 18+ | 25 | 0 |
 
 ## Fehlerhafte Sender
 
-- **Первый канал HD** (Russische Sender) — Zeitüberschreitung
-- **ТНТ HD (2)** (Russische Sender) — Zeitüberschreitung
-- **ТВ-3 HD (2)** (Russische Sender) — HTTP 403
-- **Суббота! HD** (Russische Sender) — HTTP 503
-- **Феникс плюс Кино HD (2)** (Russische Filme) — HTTP 403
-- **Домашний HD (2)** (Russische Sender) — Zeitüberschreitung
-- **СТС HD (2)** (Russische Sender) — Zeitüberschreitung
-- **РЕН ТВ (2)** (Russische Sender) — Zeitüberschreitung
-- **Пятый канал (2)** (Russische Sender) — HTTP 404
-- **Россия К HD (2)** (Russische Sender) — Zeitüberschreitung
-- **Матч! Премьер** (Russische Sender) — HTTP 403
-- **Матч! Премьер (2)** (Russische Sender) — Zeitüberschreitung
-- **Eurosport 1 HD (2)** (Russische Sender) — Zeitüberschreitung
 - **ZDF HD** (Deutsche Sender) — HTTP 403
 - **ZDF HD (2)** (Deutsche Sender) — HTTP 403
-- **SAT.1 HD (2)** (Deutsche Sender) — Zeitüberschreitung
 - **arte HD** (Deutsche Sender) — HTTP 403
 - **arte HD (2)** (Deutsche Sender) — HTTP 403
 - **3sat HD** (Deutsche Sender) — HTTP 403
@@ -50,26 +36,15 @@
 - **ZDFneo HD** (Deutsche Sender) — HTTP 403
 - **ZDFneo HD (2)** (Deutsche Sender) — HTTP 403
 - **ZDFinfo HD (2)** (Deutsche Sender) — HTTP 403
-- **ONE HD** (Deutsche Sender) — HTTP 403
-- **ONE HD (2)** (Deutsche Sender) — HTTP 403
 - **SWR HD** (Deutsche Sender) — HTTP 403
-- **MDR HD** (Deutsche Sender) — HTTP 403
-- **MDR HD (2)** (Deutsche Sender) — HTTP 403
 - **rbb HD** (Deutsche Sender) — HTTP 403
-- **rbb HD (2)** (Deutsche Sender) — HTTP 403
-- **WELT HD** (Deutsche Sender) — HTTP 401
 - **WELT HD (2)** (Deutsche Sender) — HTTP 403
 - **Radio Bremen TV HD** (Deutsche Sender) — HTTP 403
 - **Radio Bremen TV HD (2)** (Deutsche Sender) — HTTP 403
 - **3sat HD** (Deutsche Klassik) — HTTP 403
 - **arte HD** (Deutsche Klassik) — HTTP 403
-- **MDR HD** (Deutsche Klassik) — HTTP 403
 - **SWR HD** (Deutsche Klassik) — HTTP 403
 - **rbb HD** (Deutsche Klassik) — HTTP 403
-- **Folx Music Television HD** (Deutsche Musik) — HTTP 403
-- **Fireplace 4K** (4K) — HTTP 410
-- **.black HD** (Russische Filme) — HTTP 404
-- **Dorama HD (2)** (Russische Filme) — HTTP 403
 
 ---
 
