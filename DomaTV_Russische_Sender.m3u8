@@ -47,7 +47,7 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_2/variant.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Мир HD" tvg-logo="https://ngrch.github.io/iptv/logos/mir.png" group-title="Russische Sender",Мир HD
 https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Мир HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/mir.png" group-title="Russische Sender",Мир HD (2)
-http://dmitry-tv.ddns.net/hls/T2/CH_MIRHD.m3u8
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Ю HD" tvg-logo="https://ngrch.github.io/iptv/logos/you.png" group-title="Russische Sender",Ю HD
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
 #EXTINF:-1 tvg-country="RU" tvg-name="Ю HD (2)" tvg-logo="https://ngrch.github.io/iptv/logos/you.png" group-title="Russische Sender",Ю HD (2)
@@ -207,7 +207,7 @@ https://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="RT Doc HD (2)" tvg-logo="https://i.imgur.com/aeu5zIC.png" group-title="Russische Sender",RT Doc HD (2)
 https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="360 HD" tvg-logo="https://i.imgur.com/VTJqdoX.png" group-title="Russische Sender",360 HD
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
+https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="360 HD (2)" tvg-logo="https://i.imgur.com/VTJqdoX.png" group-title="Russische Sender",360 HD (2)
 https://bl.rutube.ru/livestream/07beff61e617797db550cc3a5f6ad92b/index.m3u8?s=fJX7TrQvWTM0wUInxyelDQ&e=2097454015&scheme=https
 #EXTINF:-1 tvg-country="RU" tvg-name="360 Новости HD" tvg-logo="https://i.imgur.com/YXDeX8q.png" group-title="Russische Sender",360 Новости HD
@@ -652,3 +652,79 @@ https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
 https://bl.rutube.ru/livestream/ee6a3d5ba98066c2aaace3c428a3170c/index.m3u8?s=mJNCklMh4JjmmopiQZzmTw&e=2097453996&scheme=https
 #EXTINF:-1 tvg-country="IT" tvg-name="Pluto TV Notti di Passione" tvg-logo="https://i.imgur.com/MpQtdTb.png" group-title="Erotik",Pluto TV Notti di Passione
 https://jmp2.uk/plu-6911c9704316999535eb21cf.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Anal
+http://cdn.adultiptv.net/anal.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Big Ass
+http://cdn.adultiptv.net/bigass.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Big Dick
+http://cdn.adultiptv.net/bigdick.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Big Tits
+http://cdn.adultiptv.net/bigtits.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Blonde
+http://cdn.adultiptv.net/blonde.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Blowjob
+http://cdn.adultiptv.net/blowjob.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Brunette
+http://cdn.adultiptv.net/brunette.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Compilation
+http://cdn.adultiptv.net/compilation.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Cuckold
+http://cdn.adultiptv.net/cuckold.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Fetish
+http://cdn.adultiptv.net/fetish.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Gangbang
+http://cdn.adultiptv.net/gangbang.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Hardcore
+http://cdn.adultiptv.net/hardcore.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Latina
+http://cdn.adultiptv.net/latina.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Lesbian
+http://cdn.adultiptv.net/lesbian.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net MILF
+http://cdn.adultiptv.net/milf.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Pornstar
+http://cdn.adultiptv.net/pornstar.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net POV
+http://cdn.adultiptv.net/pov.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Rough
+http://cdn.adultiptv.net/rough.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Russian
+http://cdn.adultiptv.net/russian.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Threesome
+http://cdn.adultiptv.net/threesome.m3u8
+#EXTINF:-1 group-title="Erotik 18+",MyCamTV Anal
+http://live.mycamtv.com/anal.m3u8
+#EXTINF:-1 group-title="Erotik 18+",MyCamTV Arab Girls
+http://live.mycamtv.com/arab.m3u8
+#EXTINF:-1 group-title="Erotik 18+",MyCamTV Big Ass Girls
+http://live.mycamtv.com/bigass.m3u8
+#EXTINF:-1 group-title="Erotik 18+",MyCamTV Blonde Girls
+http://live.mycamtv.com/blonde.m3u8
+#EXTINF:-1 group-title="Erotik 18+",MyCamTV Blowjob
+http://live.mycamtv.com/blowjob.m3u8
+#EXTINF:-1 group-title="Erotik 18+",MyCamTV Brunette Girls
+http://live.mycamtv.com/brunette.m3u8
+#EXTINF:-1 group-title="Erotik 18+",MyCamTV Ebony Girls
+http://live.mycamtv.com/ebony.m3u8
+#EXTINF:-1 group-title="Erotik 18+",MyCamTV Girls Squirt
+http://live.mycamtv.com/squirt.m3u8
+#EXTINF:-1 group-title="Erotik 18+",MyCamTV Latina Girls
+http://live.mycamtv.com/latina.m3u8
+#EXTINF:-1 group-title="Erotik 18+",MyCamTV Mature
+http://live.mycamtv.com/bigtits.m3u8
+#EXTINF:-1 group-title="Erotik 18+",MyCamTV Medium Girls
+http://live.mycamtv.com/medium.m3u8
+#EXTINF:-1 group-title="Erotik 18+",MyCamTV MILF
+http://live.mycamtv.com/milf.m3u8
+#EXTINF:-1 group-title="Erotik 18+",MyCamTV Skinny Girls
+http://live.mycamtv.com/skinny.m3u8
+#EXTINF:-1 group-title="Erotik 18+",MyCamTV White Girls
+http://live.mycamtv.com/white.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Asian
+http://cdn.adultiptv.net/asian.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Gay
+http://cdn.adultiptv.net/gay.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Live Cams
+http://cdn.adultiptv.net/livecams.m3u8
+#EXTINF:-1 group-title="Erotik 18+",MyCamTV Asian Girls
+http://live.mycamtv.com/asian.m3u8
