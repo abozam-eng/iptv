@@ -111,7 +111,7 @@ https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/ind
 #EXTINF:-1 tvg-country="RU" tvg-name="360 HD (2)" tvg-logo="https://i.imgur.com/VTJqdoX.png" group-title="Russische Sender",360 HD (2)
 https://bl.rutube.ru/livestream/07beff61e617797db550cc3a5f6ad92b/index.m3u8?s=fJX7TrQvWTM0wUInxyelDQ&e=2097454015&scheme=https
 #EXTINF:-1 tvg-country="RU" tvg-name="360 Новости HD" tvg-logo="https://i.imgur.com/YXDeX8q.png" group-title="Russische Sender",360 Новости HD
-https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/2.m3u8
+https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Euronews HD" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Russische Sender",Euronews HD
 https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-name="Euronews HD (2)" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Russische Sender",Euronews HD (2)
