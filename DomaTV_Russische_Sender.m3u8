@@ -728,3 +728,9 @@ http://cdn.adultiptv.net/gay.m3u8
 http://cdn.adultiptv.net/livecams.m3u8
 #EXTINF:-1 group-title="Erotik 18+",MyCamTV Asian Girls
 http://live.mycamtv.com/asian.m3u8
+#EXTINF:-1 tvg-country="INT" tvg-name="AdultIPTV.net Interracial" tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="Erotik 18+",AdultIPTV.net Interracial
+http://cdn.adultiptv.net/interracial.m3u8
+#EXTINF:-1 tvg-country="US" tvg-name="Miami TV Jenny Live HD" tvg-logo="https://i.imgur.com/3vsBZI3.png" group-title="Erotik 18+",Miami TV Jenny Live HD
+https://59ec5453559f0.streamlock.net/JennyLive/JennyLive/playlist.m3u8
+#EXTINF:-1 tvg-country="MX" tvg-name="Miami TV Mexico HD" tvg-logo="https://i.imgur.com/MpQtdTb.png" group-title="Erotik 18+",Miami TV Mexico HD
+https://59ec5453559f0.streamlock.net/mexicotv/smil:miamitvmexico/playlist.m3u8
