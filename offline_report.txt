@@ -1,69 +1,113 @@
-# Offline-Bericht — Reguläre russische Sender (2026-12-30 19:52 UTC)
-# Getestet: 147 | OK (inkl. Retry): 79 | Ersetzt (HD): 2 | Offline (nicht ersetzbar): 66
+# IPTV Bereinigungsbericht (2026-12-30)
+# Vorher: 367 Eintraege -> Nachher: 283 live verifizierte Eintraege
+# Repariert (mit neuem HD-Ersatz): 19 Sender-Eintraege
+# Entfernte tote/Abo-Tafel-Eintraege: 86
 
-[Russische Sender] Первый канал HD | HTTP-Fehler: URLError (nur SD gefunden: 576p) | http://91.205.196.7:8000/play/a014
-[Russische Sender] НТВ HD | Stream zu kurz (289B) | https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
-[Russische Sender] Россия 24 HD (2) | HTTP-Fehler: URLError (nur SD gefunden: 576p) | https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8
-[Russische Sender] ТНТ HD (2) | HTTP-Fehler: URLError | http://91.205.196.7:8000/play/a017
-[Russische Sender] ТВ-3 HD (2) | HTTP 403 | http://arbiter.bolshoe.tv/?path=streaming/tv3/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA4OjQ1OjE2IFBNJmhhc2hfdmFsdWU9N3pVbG52UGlsc1BnWERGeFliQko5UT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
-[Russische Filme] Кинопремьера HD | Schwarzbild (3.0s) | http://s2.00x00.es/10167/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Кино ТВ HD | Schwarzbild (3.0s) | http://s2.00x00.es/10151/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Кино ТВ HD (2) | HTTP-Fehler: URLError | http://vod.tuva.ru/kinotv/index.m3u8
-[Russische Filme] Дом кино Премиум HD | Schwarzbild (3.0s) | http://s2.00x00.es/10126/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Кинохит HD | Schwarzbild (3.0s) | http://s2.00x00.es/10144/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Кинохит HD (2) | Schwarzbild (3.0s) | http://s2.00x00.es/10143/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Киносемья HD | Schwarzbild (3.0s) | http://s2.00x00.es/10140/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Киномикс HD | Schwarzbild (3.0s) | http://s2.00x00.es/10137/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Киномикс HD (2) | Schwarzbild (3.0s) | http://s2.00x00.es/10136/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Кинокомедия HD | Schwarzbild (3.0s) | http://s2.00x00.es/10135/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Киносвидание HD | HTTP-Fehler: URLError | https://stream3.cinerama.uz/1203/index.m3u8
-[Russische Filme] Киносвидание HD (2) | Schwarzbild (3.0s) | http://s2.00x00.es/10138/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Мосфильм. Золотая коллекция HD | Schwarzbild (3.0s) | http://s2.00x00.es/10208/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Мосфильм. Золотая коллекция HD (2) | ffprobe Timeout (>8s) | https://vits.tv/streams/stream3.php?id=mosfilm-zolotaya-kollektsiya
-[Russische Filme] Киноужас HD | Schwarzbild (3.0s) | http://s2.00x00.es/10186/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Киноужас HD (2) | Schwarzbild (3.0s) | http://s2.00x00.es/10187/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Наше новое кино HD | Schwarzbild (3.0s) | http://s2.00x00.es/10169/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] viju TV1000 русское HD | Schwarzbild (3.0s) | http://s2.00x00.es/10106/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Кино 1 HD | Schwarzbild (3.0s) | http://s2.00x00.es/10153/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Кино 1 HD (2) | Schwarzbild (3.0s) | http://s2.00x00.es/10233/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] viju TV1000 HD | Schwarzbild (3.0s) (nur SD gefunden: 576p) | http://s2.00x00.es/10101/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] viju TV1000 HD (2) | Schwarzbild (3.0s) (nur SD gefunden: 576p) | http://s2.00x00.es/10102/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] viju+ Premiere HD (2) | Schwarzbild (3.0s) | http://s2.00x00.es/10115/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Кинопоказ HD | HTTP-Fehler: URLError | https://stream3.cinerama.uz/1057/index.m3u8
-[Russische Filme] Кинопоказ HD (2) | Schwarzbild (3.0s) | http://s2.00x00.es/10110/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Мужское кино HD | HTTP-Fehler: URLError (nur SD gefunden: 576p) | https://stream3.cinerama.uz/1237/index.m3u8
-[Russische Filme] Мужское кино HD (2) | Schwarzbild (3.0s) (nur SD gefunden: 576p) | http://s2.00x00.es/10181/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Киносерия HD | Schwarzbild (3.0s) | http://s2.00x00.es/10142/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Киносерия HD (2) | Schwarzbild (3.0s) | http://s2.00x00.es/10141/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Феникс плюс Кино HD | Schwarzbild (3.0s) | http://s2.00x00.es/10111/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Феникс плюс Кино HD (2) | HTTP 403 | http://arbiter.bolshoe.tv/?path=streaming/fenixkino/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA4OjQ1OjE2IFBNJmhhc2hfdmFsdWU9N3pVbG52UGlsc1BnWERGeFliQko5UT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
-[Russische Sender] Домашний HD (2) | HTTP-Fehler: URLError | http://91.205.196.7:8000/play/a01b
-[Russische Sender] СТС HD (2) | HTTP-Fehler: URLError (nur SD gefunden: 576p) | http://91.205.196.7:8000/play/a019
-[Russische Sender] Gags Network | HTTP 404 | https://streams2.sofast.tv/ptnr-yupptv/title-JUST_FOR_LAUGHS_GAGS_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2790d143-5874-4146-bf91-9063c52b2f15/manifest.m3u8
-[Russische Sender] РЕН ТВ (2) | HTTP-Fehler: URLError (nur SD gefunden: 576p) | http://91.205.196.7:8000/play/a016
-[Russische Sender] Пятый канал (2) | HTTP 404 | https://ext.cdn.nashnet.tv/228.0.4.26/index.m3u8
-[Russische Sender] Россия К HD (2) | HTTP-Fehler: URLError | http://91.205.196.7:8000/play/a01j
-[Russische Sender] Карусель | HTTP-Fehler: URLError | https://stream3.cinerama.uz/1034/index.m3u8
-[Russische Sender] Мир 24 HD | HTTP-Fehler: URLError | https://stream3.cinerama.uz/1219/index.m3u8
-[Russische Sender] Известия HD | Segment-Fehler: URLError | https://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
-[Russische Sender] Известия HD (2) | ffprobe Timeout (>8s) | http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
-[Russische Sender] Матч! Премьер | HTTP 403 (nur SD gefunden: 576p) | http://95.181.17.26/dvr01/hd1/NashFutHD/chunks.m3u8?&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA4OjQ1OjE2IFBNJmhhc2hfdmFsdWU9N3pVbG52UGlsc1BnWERGeFliQko5UT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
-[Russische Sender] Матч! Премьер (2) | HTTP-Fehler: URLError (nur SD gefunden: 576p) | http://91.205.196.7:8000/play/a03l
-[Russische Sender] viju+ Sport HD | HTTP-Fehler: URLError | https://stream3.cinerama.uz/1229/index.m3u8
-[Russische Sender] Eurosport 1 HD (2) | HTTP-Fehler: URLError | http://91.205.196.7:8000/play/a02v
-[Russische Sender] 360 Новости HD | Segment-Fehler: TimeoutError | https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
-[Russische Sender] История HD | HTTP-Fehler: URLError | https://stream3.cinerama.uz/1046/index.m3u8
-[Russische Sender] История HD (2) | HTTP-Fehler: URLError | https://stream3.cinerama.uz/1266/index.m3u8
-[Russische Filme] .black HD | HTTP 404 | http://46.244.99.71:8181/stream/35/index.m3u8
-[Russische Filme] Bollywood HD | HTTP-Fehler: URLError (nur SD gefunden: 576p) | https://stream3.cinerama.uz/1444/index.m3u8
-[Russische Filme] Dom Kino Premium HD | Schwarzbild (3.0s) | http://s2.00x00.es/10126/index.m3u8?token=0C0BB8C458E3
-[Russische Filme] Dorama HD | HTTP-Fehler: URLError (nur SD gefunden: 576p) | https://stream3.cinerama.uz/1273/index.m3u8
-[Russische Filme] Dorama HD (2) | HTTP 403 (nur SD gefunden: 576p) | http://95.181.17.26/dvr01/hd1/dorama/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA4OjQ1OjE2IFBNJmhhc2hfdmFsdWU9N3pVbG52UGlsc1BnWERGeFliQko5UT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
-[Russische Filme] Star Family HD | Schwarzbild (3.0s) | https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
-[Russische Filme] viju TV1000 action HD | HTTP-Fehler: URLError | https://stream3.cinerama.uz/1225/index.m3u8
-[Russische Filme] viju+ Comedy HD | HTTP-Fehler: URLError | https://stream3.cinerama.uz/1061/index.m3u8
-[Russische Filme] viju+ Serial HD | HTTP-Fehler: URLError | https://stream3.cinerama.uz/1224/index.m3u8
-[Russische Filme] Наше HD | HTTP-Fehler: URLError | https://stream3.cinerama.uz/1051/index.m3u8
-[Russische Serien] viju+ Serial HD | HTTP-Fehler: URLError | https://stream3.cinerama.uz/1224/index.m3u8
-[Russische Serien] Честный детектив HD | ffprobe Timeout (>8s) | https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
-[Russische Klassik] Россия К HD | HTTP-Fehler: URLError | https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
+## Repariert (HD-Ersatz live verifiziert)
+- [Russische Sender] Россия 24 HD -> http://stream1.cinerama.uz/1021/index.m3u8
+- [Russische Filme] Кинохит HD -> http://194.213.121.1:4321/udp/228.0.3.173:1234
+- [Russische Filme] Киномикс HD -> http://stream1.cinerama.uz/1233/index.m3u8
+- [Russische Filme] Киносвидание HD -> http://stream1.cinerama.uz/1203/index.m3u8
+- [Russische Filme] Кинопоказ HD -> http://stream1.cinerama.uz/1057/index.m3u8
+- [Russische Filme] Мужское кино HD -> http://stream1.cinerama.uz/1237/index.m3u8
+- [Russische Sender] viju+ Sport HD -> http://stream1.cinerama.uz/1229/index.m3u8
+- [Russische Sender] Eurosport 1 HD -> http://178.134.1.158:8081/eurosport/index.m3u8
+- [Russische Sender] RU.TV HD -> http://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=http
+- [Russische Sender] 360 Новости HD -> https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/2.m3u8
+- [Deutsche Sender] BR Fernsehen HD -> http://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
+- [Deutsche Sender] MDR HD -> http://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8, https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8
+- [Deutsche Sender] hr-fernsehen HD -> https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
+- [Deutsche Klassik] BR Fernsehen HD -> http://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
+- [Deutsche Klassik] MDR HD -> http://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8, https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8
+- [Deutsche Klassik] hr-fernsehen HD -> https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
+- [Russische Filme] .red HD -> http://178.134.1.158:8081/red/index.m3u8
+- [Russische Filme] viju TV1000 action HD -> http://stream1.cinerama.uz/1225/index.m3u8
+- [Russische Filme] viju+ Comedy HD -> http://stream1.cinerama.uz/1061/index.m3u8
+
+## Entfernt (tot / Schwarzbild / Abo-Tafel 'ОТСУТСТВУЕТ ПОДПИСКА' / Geo-Sperre)
+- [Russische Sender] Первый канал HD | http://91.205.196.7:8000/play/a014: Connection timed out | http://91.205.196.7:8000/play/a014
+- [Russische Sender] Россия 24 HD (2) | no_audio | https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8
+- [Russische Sender] ТНТ HD (2) | http://91.205.196.7:8000/play/a017: Connection timed out | http://91.205.196.7:8000/play/a017
+- [Russische Sender] ТВ Центр HD | frozen_plate(mae_ref=17.2) | https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_2/variant.m3u8
+- [Russische Sender] Пятница HD (2) | frozen_plate(mae_ref=17.2) | http://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
+- [Russische Sender] ТВ-3 HD (2) | http://arbiter.bolshoe.tv/?path=streaming/tv3/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA4OjQ1Oj | http://arbiter.bolshoe.tv/?path=streaming/tv3/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA4OjQ1OjE2IFBNJmhhc2hfdmFsdWU9N3pVbG52UGlsc1BnWERGeFliQko5UT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+- [Russische Sender] Муз-ТВ HD (2) | frozen_plate(mae_ref=17.2) | http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_2/variant.m3u8
+- [Russische Filme] Кинопремьера HD | abo_tafel(mae=11.8) | http://s2.00x00.es/10167/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Кино ТВ HD | abo_tafel(mae=11.8) | http://s2.00x00.es/10151/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Дом кино Премиум HD | abo_tafel(mae=11.8) | http://s2.00x00.es/10126/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Кинохит HD (2) | abo_tafel(mae=11.8) | http://s2.00x00.es/10143/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Киносемья HD | abo_tafel(mae=11.8) | http://s2.00x00.es/10140/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Киномикс HD (2) | abo_tafel(mae=11.8) | http://s2.00x00.es/10136/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Кинокомедия HD | abo_tafel(mae=11.8) | http://s2.00x00.es/10135/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Киносвидание HD (2) | abo_tafel(mae=11.8) | http://s2.00x00.es/10138/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Мосфильм. Золотая коллекция HD | abo_tafel(mae=11.8) | http://s2.00x00.es/10208/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Киноужас HD | abo_tafel(mae=11.8) | http://s2.00x00.es/10186/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Киноужас HD (2) | abo_tafel(mae=11.8) | http://s2.00x00.es/10187/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Наше новое кино HD | abo_tafel(mae=11.8) | http://s2.00x00.es/10169/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Наше новое кино HD (2) | frozen_plate(mae_ref=16.6) | http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+- [Russische Filme] viju TV1000 русское HD | abo_tafel(mae=11.8) | http://s2.00x00.es/10106/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Кино 1 HD | abo_tafel(mae=11.8) | http://s2.00x00.es/10153/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Кино 1 HD (2) | abo_tafel(mae=11.8) | http://s2.00x00.es/10233/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] viju TV1000 HD | abo_tafel(mae=11.8) | http://s2.00x00.es/10101/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] viju TV1000 HD (2) | abo_tafel(mae=11.8) | http://s2.00x00.es/10102/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] viju+ Premiere HD (2) | abo_tafel(mae=11.8) | http://s2.00x00.es/10115/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Кинопоказ HD (2) | abo_tafel(mae=11.8) | http://s2.00x00.es/10110/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Мужское кино HD (2) | abo_tafel(mae=11.8) | http://s2.00x00.es/10181/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Киносерия HD | abo_tafel(mae=11.8) | http://s2.00x00.es/10142/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Киносерия HD (2) | abo_tafel(mae=11.8) | http://s2.00x00.es/10141/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Феникс плюс Кино HD | abo_tafel(mae=11.8) | http://s2.00x00.es/10111/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Феникс плюс Кино HD (2) | http://arbiter.bolshoe.tv/?path=streaming/fenixkino/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA4 | http://arbiter.bolshoe.tv/?path=streaming/fenixkino/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA4OjQ1OjE2IFBNJmhhc2hfdmFsdWU9N3pVbG52UGlsc1BnWERGeFliQko5UT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+- [Russische Filme] Классика кино HD (2) | abo_tafel(mae=13.9) | https://serv25.vintera.tv/dai/k_kino_dai_scte-35/playlist.m3u8
+- [Russische Sender] Домашний HD | frozen_plate(mae_ref=17.2) | http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
+- [Russische Sender] Домашний HD (2) | http://91.205.196.7:8000/play/a01b: Connection timed out | http://91.205.196.7:8000/play/a01b
+- [Russische Sender] СТС HD | frozen_plate(mae_ref=17.2) | http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
+- [Russische Sender] СТС HD (2) | http://91.205.196.7:8000/play/a019: Connection timed out | http://91.205.196.7:8000/play/a019
+- [Russische Sender] РЕН ТВ | frozen_plate(mae_ref=17.2) | http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_2/variant.m3u8
+- [Russische Sender] РЕН ТВ (2) | http://91.205.196.7:8000/play/a016: Connection timed out | http://91.205.196.7:8000/play/a016
+- [Russische Sender] Пятый канал | frozen_plate(mae_ref=17.2) | https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_4/variant.m3u8
+- [Russische Sender] Пятый канал (2) | https://ext.cdn.nashnet.tv/228.0.4.26/index.m3u8: Server returned 404 Not Found | https://ext.cdn.nashnet.tv/228.0.4.26/index.m3u8
+- [Russische Sender] Россия К HD (2) | http://91.205.196.7:8000/play/a01j: Connection timed out | http://91.205.196.7:8000/play/a01j
+- [Russische Sender] Карусель | https://stream3.cinerama.uz/1034/index.m3u8: Connection timed out | https://stream3.cinerama.uz/1034/index.m3u8
+- [Russische Sender] Карусель (2) | frozen_plate(mae_ref=17.2) | http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
+- [Russische Sender] Мир 24 HD | https://stream3.cinerama.uz/1219/index.m3u8: Connection timed out | https://stream3.cinerama.uz/1219/index.m3u8
+- [Russische Sender] РБК HD | https://f78lz4fal0.a.trbcdn.net/cdnvideo/rbctvhd_1080p/index.m3u8?e=cdnvideo&t=zz9YtX: Connection timed out | https://f78lz4fal0.a.trbcdn.net/cdnvideo/rbctvhd_1080p/index.m3u8?e=cdnvideo&t=zz9YtX
+- [Russische Sender] Матч! Премьер | http://95.181.17.26/dvr01/hd1/NashFutHD/chunks.m3u8?&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA4OjQ1OjE2IFBNJmhhc2hfdm | http://95.181.17.26/dvr01/hd1/NashFutHD/chunks.m3u8?&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA4OjQ1OjE2IFBNJmhhc2hfdmFsdWU9N3pVbG52UGlsc1BnWERGeFliQko5UT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+- [Russische Sender] Матч! Премьер (2) | http://91.205.196.7:8000/play/a03l: Connection timed out | http://91.205.196.7:8000/play/a03l
+- [Russische Sender] Eurosport 1 HD (2) | http://91.205.196.7:8000/play/a02v: Connection timed out | http://91.205.196.7:8000/play/a02v
+- [Russische Sender] RU.TV HD (2) | ffprobe_timeout | https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
+- [Russische Sender] 360 Новости HD (2) | ffprobe_timeout | https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
+- [Russische Sender] История HD | https://stream3.cinerama.uz/1046/index.m3u8: Connection timed out | https://stream3.cinerama.uz/1046/index.m3u8
+- [Russische Sender] История HD (2) | https://stream3.cinerama.uz/1266/index.m3u8: Connection timed out | https://stream3.cinerama.uz/1266/index.m3u8
+- [Comedy] Смотрим 100% Праздник (2) | Error opening input files: Connection timed out | https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
+- [Russische Musik] 100% Классика HD | frozen_plate(mae_ref=45.2) | https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
+- [Deutsche Sender] SAT.1 HD (2) | http://88.212.7.11/live/test_sat_eins_tizen/playlist.m3u8: Connection timed out | http://88.212.7.11/live/test_sat_eins_tizen/playlist.m3u8
+- [Deutsche Sender] ZDFneo HD (2) | ffmpeg_timeout | http://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8
+- [Deutsche Sender] WDR HD | ffprobe_timeout | https://wdr-live.ard-mcdn.de/wdr/aachen/hls/de/master.m3u8
+- [Deutsche Sender] BR Fernsehen HD (2) | ffprobe_timeout | https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
+- [Deutsche Sender] MDR HD (2) | ffprobe_timeout | https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/master.m3u8
+- [Deutsche Sender] hr-fernsehen HD (2) | ffprobe_timeout | http://hrhls.akamaized.net/hls/live/2024525/hrhls/master.m3u8
+- [Deutsche Sender] rbb HD | ffprobe_timeout | https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8
+- [Deutsche Sender] N24 Doku HD (2) | abo_tafel(mae=11.3) | https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60080e8a4bf36000076a81b1/master.m3u8?advertisingId=&appName=web&appVersion=unknown&deviceDNT=0&deviceId=123456&deviceLat=52.52&deviceLon=13.40&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&serverSideAds=false
+- [Deutsche Klassik] arte HD | ffprobe_timeout | https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
+- [Deutsche Musik] Folx Music Television HD | https://folxapp.b-cdn.net/1080p/index.m3u8: Server returned 403 Forbidden (access denied) | https://folxapp.b-cdn.net/1080p/index.m3u8
+- [Panorama HD] Живая природа HD | https://stream3.cinerama.uz/1411/index.m3u8: Connection timed out | https://stream3.cinerama.uz/1411/index.m3u8
+- [Panorama HD] viju Nature HD | https://stream3.cinerama.uz/1228/index.m3u8: Connection timed out | https://stream3.cinerama.uz/1228/index.m3u8
+- [Panorama HD] viju Explore HD | https://stream3.cinerama.uz/1045/index.m3u8: Connection timed out | https://stream3.cinerama.uz/1045/index.m3u8
+- [Panorama HD] Animal Planet HD | https://stream3.cinerama.uz/1043/index.m3u8: Connection timed out | https://stream3.cinerama.uz/1043/index.m3u8
+- [Panorama HD] National Geographic Wild HD | https://stream3.cinerama.uz/1042/index.m3u8: Connection timed out | https://stream3.cinerama.uz/1042/index.m3u8
+- [4K] Bloomberg TV+ 4K (2) | abo_tafel(mae=9.4) | http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
+- [4K] Fireplace 4K | https://river-4-421.rtbcdn.ru/hls-vod/2hZrDlbFUpIV9EHgKdig3g/1798058908/1899/0x5000c500e511570c/8311ad94048f47808d4e72cc | https://river-4-421.rtbcdn.ru/hls-vod/2hZrDlbFUpIV9EHgKdig3g/1798058908/1899/0x5000c500e511570c/8311ad94048f47808d4e72cc32aa7238.mp4.m3u8?i=3840x2160_6480&streams=v1a1
+- [4K] Fireplace 4K (2) | frozen_plate(mae_ref=17.2) | https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R05_KAMINTV/variant.m3u8
+- [4K] Love Nature 4K | abo_tafel(mae=12.1) | https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
+- [Russische Filme] .black HD | http://46.244.99.71:8181/stream/35/index.m3u8: Server returned 404 Not Found | http://46.244.99.71:8181/stream/35/index.m3u8
+- [Russische Filme] Bollywood HD | https://stream3.cinerama.uz/1444/index.m3u8: Connection timed out | https://stream3.cinerama.uz/1444/index.m3u8
+- [Russische Filme] Bollywood HD (2) | no_video | http://176.113.48.221:8986/71
+- [Russische Filme] Dom Kino Premium HD | abo_tafel(mae=11.8) | http://s2.00x00.es/10126/index.m3u8?token=0C0BB8C458E3
+- [Russische Filme] Dorama HD | https://stream3.cinerama.uz/1273/index.m3u8: Connection timed out | https://stream3.cinerama.uz/1273/index.m3u8
+- [Russische Filme] Dorama HD (2) | http://95.181.17.26/dvr01/hd1/dorama/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA4OjQ1OjE2IFBNJmhhc2hfdmFsdW | http://95.181.17.26/dvr01/hd1/dorama/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA4OjQ1OjE2IFBNJmhhc2hfdmFsdWU9N3pVbG52UGlsc1BnWERGeFliQko5UT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+- [Russische Filme] Star Family HD | abo_tafel(mae=11.1) | https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
+- [Russische Filme] viju+ Serial HD | https://stream3.cinerama.uz/1224/index.m3u8: Connection timed out | https://stream3.cinerama.uz/1224/index.m3u8
+- [Russische Filme] Наше HD | https://stream3.cinerama.uz/1051/index.m3u8: Connection timed out | https://stream3.cinerama.uz/1051/index.m3u8
+- [Russische Serien] viju+ Serial HD | https://stream3.cinerama.uz/1224/index.m3u8: Connection timed out | https://stream3.cinerama.uz/1224/index.m3u8
+- [Russische Serien] Честный детектив HD | ffprobe_timeout | https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
+- [18+] Code Fashion TV HD | ffprobe_timeout | https://cdn2.invivo.bg/Codefashion_5500/index.m3u8
