@@ -1,15 +1,15 @@
 # Stream-Bericht
 
-**Datum:** 30.12.2026, 23:48 UTC
+**Datum:** 31.12.2026, 21:15 UTC
 
-**Geprüft:** 283 Sender · **OK:** 245 · **Fehler:** 38
+**Geprüft:** 283 Sender · **OK:** 242 · **Fehler:** 41
 
 ## Ergebnis nach Gruppe
 
 | Gruppe | OK | Fehler |
 | --- | ---: | ---: |
 | Russische Sender | 45 | 0 |
-| Russische Filme | 25 | 0 |
+| Russische Filme | 23 | 2 |
 | Comedy | 18 | 0 |
 | Russische Musik | 7 | 1 |
 | Deutsche Sender | 44 | 21 |
@@ -21,11 +21,13 @@
 | Russische Serien | 1 | 0 |
 | Russische Klassik | 3 | 0 |
 | 18+ | 5 | 0 |
-| Erotik | 8 | 1 |
+| Erotik | 7 | 2 |
 | Erotik 18+ | 41 | 0 |
 
 ## Fehlerhafte Sender
 
+- **Кинохит HD** (Russische Filme) — HTTP 503
+- **Мосфильм. Золотая коллекция HD** (Russische Filme) — Zeitüberschreitung
 - **Stingray Classica HD (2)** (Russische Musik) — HTTP 429
 - **ZDF HD** (Deutsche Sender) — HTTP 403
 - **ZDF HD (2)** (Deutsche Sender) — HTTP 403
@@ -63,6 +65,7 @@
 - **Love Nature HD (2)** (Panorama HD) — HTTP 429
 - **NatureTime HD (2)** (Panorama HD) — HTTP 429
 - **Love Nature 4K** (4K) — HTTP 429
+- **Playboy TV HD** (Erotik) — HTTP 404
 - **Pluto TV Notti di Passione** (Erotik) — HTTP 429
 
 ---
