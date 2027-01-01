@@ -1,17 +1,17 @@
 # Stream-Bericht
 
-**Datum:** 31.12.2026, 21:15 UTC
+**Datum:** 01.01.2027, 21:37 UTC
 
-**Geprüft:** 283 Sender · **OK:** 242 · **Fehler:** 41
+**Geprüft:** 283 Sender · **OK:** 240 · **Fehler:** 43
 
 ## Ergebnis nach Gruppe
 
 | Gruppe | OK | Fehler |
 | --- | ---: | ---: |
 | Russische Sender | 45 | 0 |
-| Russische Filme | 23 | 2 |
-| Comedy | 18 | 0 |
-| Russische Musik | 7 | 1 |
+| Russische Filme | 24 | 1 |
+| Comedy | 16 | 2 |
+| Russische Musik | 6 | 2 |
 | Deutsche Sender | 44 | 21 |
 | Deutsche Serien | 0 | 6 |
 | Deutsche Klassik | 11 | 4 |
@@ -26,8 +26,10 @@
 
 ## Fehlerhafte Sender
 
-- **Кинохит HD** (Russische Filme) — HTTP 503
 - **Мосфильм. Золотая коллекция HD** (Russische Filme) — Zeitüberschreitung
+- **MTV Ridiculousness** (Comedy) — HTTP 429
+- **MTV Ridiculousness (2)** (Comedy) — HTTP 429
+- **Bridge Deluxe HD** (Russische Musik) — Zeitüberschreitung
 - **Stingray Classica HD (2)** (Russische Musik) — HTTP 429
 - **ZDF HD** (Deutsche Sender) — HTTP 403
 - **ZDF HD (2)** (Deutsche Sender) — HTTP 403
